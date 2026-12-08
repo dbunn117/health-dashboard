@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-07T08:04:55.480112-08:00",
+  "generated_at": "2026-12-08T08:04:48.171912-08:00",
   "date_range": {
     "start": "2024-01-23",
-    "end": "2026-12-07",
-    "days": 1050
+    "end": "2026-12-08",
+    "days": 1051
   },
   "summary30": {
     "days": 30,
-    "avg_glucose": 165.4,
-    "tir_70_180": 67.05,
-    "high_pct": 25.74,
+    "avg_glucose": 165.28,
+    "tir_70_180": 68.02,
+    "high_pct": 25.04,
     "very_high_pct": 5.82,
-    "low_pct": 1.25,
-    "very_low_pct": 0.14,
-    "gmi": 7.27,
-    "avg_total_insulin": 40.94,
-    "avg_basal": 22.68,
-    "avg_bolus": 18.26,
-    "avg_carbs": 163.62,
-    "avg_cv_pct": 29.82,
+    "low_pct": 1.01,
+    "very_low_pct": 0.12,
+    "gmi": 7.26,
+    "avg_total_insulin": 41.21,
+    "avg_basal": 22.88,
+    "avg_bolus": 18.33,
+    "avg_carbs": 163.1,
+    "avg_cv_pct": 29.56,
     "overnight_low_pct": 0.91,
-    "evening_avg": 157.97,
-    "avg_recovery": 63.73,
-    "avg_hrv": 49.95,
-    "avg_rhr": 49.6,
-    "avg_sleep_performance": 88.23,
-    "avg_respiratory_rate": 13.31,
+    "evening_avg": 159.5,
+    "avg_recovery": 64.2,
+    "avg_hrv": 50.13,
+    "avg_rhr": 49.53,
+    "avg_sleep_performance": 88.37,
+    "avg_respiratory_rate": 13.32,
     "workout_count": 17,
     "hr_zones": {
       "zone0_min": 281.7,
@@ -37,34 +37,6 @@
     }
   },
   "daily90": [
-    {
-      "local_date": "2026-09-09",
-      "cgm_count": 288,
-      "avg_glucose": 150.23,
-      "median_glucose": 141.0,
-      "gmi": 6.9,
-      "tir_70_180": 78.12,
-      "very_high_pct": 7.64,
-      "high_pct": 11.11,
-      "low_pct": 3.12,
-      "very_low_pct": 0.0,
-      "total_insulin": 50.45,
-      "total_basal": 20.0,
-      "total_bolus": 30.45,
-      "bolus_sum": 30.45,
-      "carbs_sum": 190.0,
-      "bolus_count": 10,
-      "alarm_count": 176,
-      "stddev": 59.16,
-      "cv_pct": 39.38,
-      "overnight_avg": 120.47,
-      "morning_avg": 204.22,
-      "afternoon_avg": 130.96,
-      "evening_avg": 145.26,
-      "overnight_low_pct": 0.0,
-      "morning_high_pct": 48.61,
-      "evening_high_pct": 16.67
-    },
     {
       "local_date": "2026-09-10",
       "cgm_count": 288,
@@ -1762,7 +1734,7 @@
       "bolus_sum": 15.75,
       "carbs_sum": 214.0,
       "bolus_count": 6,
-      "alarm_count": 592,
+      "alarm_count": 612,
       "stddev": 41.42,
       "cv_pct": 28.17,
       "overnight_avg": 158.01,
@@ -1790,7 +1762,7 @@
       "bolus_sum": 17.45,
       "carbs_sum": 155.0,
       "bolus_count": 9,
-      "alarm_count": 477,
+      "alarm_count": 494,
       "stddev": 56.54,
       "cv_pct": 33.16,
       "overnight_avg": 140.33,
@@ -1818,7 +1790,7 @@
       "bolus_sum": 27.65,
       "carbs_sum": 160.0,
       "bolus_count": 17,
-      "alarm_count": 401,
+      "alarm_count": 416,
       "stddev": 56.32,
       "cv_pct": 27.52,
       "overnight_avg": 222.25,
@@ -1846,7 +1818,7 @@
       "bolus_sum": 28.75,
       "carbs_sum": 175.0,
       "bolus_count": 21,
-      "alarm_count": 227,
+      "alarm_count": 236,
       "stddev": 75.17,
       "cv_pct": 32.39,
       "overnight_avg": 311.9,
@@ -1874,7 +1846,7 @@
       "bolus_sum": 20.15,
       "carbs_sum": 180.0,
       "bolus_count": 7,
-      "alarm_count": 292,
+      "alarm_count": 304,
       "stddev": 47.08,
       "cv_pct": 28.75,
       "overnight_avg": 134.12,
@@ -1902,7 +1874,7 @@
       "bolus_sum": 14.5,
       "carbs_sum": 140.0,
       "bolus_count": 8,
-      "alarm_count": 323,
+      "alarm_count": 337,
       "stddev": 44.33,
       "cv_pct": 27.33,
       "overnight_avg": 146.46,
@@ -1930,7 +1902,7 @@
       "bolus_sum": 15.85,
       "carbs_sum": 90.0,
       "bolus_count": 9,
-      "alarm_count": 288,
+      "alarm_count": 301,
       "stddev": 64.3,
       "cv_pct": 36.54,
       "overnight_avg": 222.0,
@@ -1958,7 +1930,7 @@
       "bolus_sum": 19.2,
       "carbs_sum": 188.0,
       "bolus_count": 14,
-      "alarm_count": 338,
+      "alarm_count": 354,
       "stddev": 43.03,
       "cv_pct": 26.0,
       "overnight_avg": 164.15,
@@ -1986,7 +1958,7 @@
       "bolus_sum": 21.5,
       "carbs_sum": 185.0,
       "bolus_count": 13,
-      "alarm_count": 325,
+      "alarm_count": 341,
       "stddev": 36.27,
       "cv_pct": 21.47,
       "overnight_avg": 179.86,
@@ -2014,7 +1986,7 @@
       "bolus_sum": 18.85,
       "carbs_sum": 185.0,
       "bolus_count": 8,
-      "alarm_count": 96,
+      "alarm_count": 101,
       "stddev": 54.01,
       "cv_pct": 33.49,
       "overnight_avg": 209.89,
@@ -2042,7 +2014,7 @@
       "bolus_sum": 15.3,
       "carbs_sum": 170.0,
       "bolus_count": 6,
-      "alarm_count": 148,
+      "alarm_count": 156,
       "stddev": 30.53,
       "cv_pct": 19.66,
       "overnight_avg": 163.17,
@@ -2070,7 +2042,7 @@
       "bolus_sum": 16.25,
       "carbs_sum": 150.0,
       "bolus_count": 7,
-      "alarm_count": 223,
+      "alarm_count": 236,
       "stddev": 45.39,
       "cv_pct": 28.83,
       "overnight_avg": 162.82,
@@ -2098,7 +2070,7 @@
       "bolus_sum": 15.3,
       "carbs_sum": 140.0,
       "bolus_count": 5,
-      "alarm_count": 99,
+      "alarm_count": 105,
       "stddev": 43.36,
       "cv_pct": 26.39,
       "overnight_avg": 183.19,
@@ -2126,7 +2098,7 @@
       "bolus_sum": 16.4,
       "carbs_sum": 180.0,
       "bolus_count": 8,
-      "alarm_count": 30,
+      "alarm_count": 32,
       "stddev": 42.09,
       "cv_pct": 27.08,
       "overnight_avg": 182.14,
@@ -2154,7 +2126,7 @@
       "bolus_sum": 25.85,
       "carbs_sum": 155.0,
       "bolus_count": 10,
-      "alarm_count": 42,
+      "alarm_count": 45,
       "stddev": 38.74,
       "cv_pct": 20.06,
       "overnight_avg": 165.76,
@@ -2182,7 +2154,7 @@
       "bolus_sum": 14.5,
       "carbs_sum": 150.0,
       "bolus_count": 5,
-      "alarm_count": 52,
+      "alarm_count": 56,
       "stddev": 22.88,
       "cv_pct": 15.62,
       "overnight_avg": 149.42,
@@ -2210,7 +2182,7 @@
       "bolus_sum": 20.15,
       "carbs_sum": 188.0,
       "bolus_count": 9,
-      "alarm_count": 72,
+      "alarm_count": 78,
       "stddev": 46.73,
       "cv_pct": 32.64,
       "overnight_avg": 144.1,
@@ -2238,7 +2210,7 @@
       "bolus_sum": 17.85,
       "carbs_sum": 150.0,
       "bolus_count": 6,
-      "alarm_count": 111,
+      "alarm_count": 121,
       "stddev": 44.36,
       "cv_pct": 30.36,
       "overnight_avg": 168.89,
@@ -2266,7 +2238,7 @@
       "bolus_sum": 23.45,
       "carbs_sum": 130.0,
       "bolus_count": 9,
-      "alarm_count": 52,
+      "alarm_count": 57,
       "stddev": 75.55,
       "cv_pct": 41.07,
       "overnight_avg": 199.64,
@@ -2294,7 +2266,7 @@
       "bolus_sum": 11.2,
       "carbs_sum": 135.0,
       "bolus_count": 5,
-      "alarm_count": 30,
+      "alarm_count": 33,
       "stddev": 37.89,
       "cv_pct": 24.81,
       "overnight_avg": 124.89,
@@ -2322,7 +2294,7 @@
       "bolus_sum": 15.95,
       "carbs_sum": 175.0,
       "bolus_count": 9,
-      "alarm_count": 16,
+      "alarm_count": 18,
       "stddev": 40.98,
       "cv_pct": 27.13,
       "overnight_avg": 169.25,
@@ -2350,7 +2322,7 @@
       "bolus_sum": 18.65,
       "carbs_sum": 150.0,
       "bolus_count": 7,
-      "alarm_count": 71,
+      "alarm_count": 81,
       "stddev": 38.36,
       "cv_pct": 24.06,
       "overnight_avg": 157.12,
@@ -2378,7 +2350,7 @@
       "bolus_sum": 17.35,
       "carbs_sum": 175.0,
       "bolus_count": 5,
-      "alarm_count": 6,
+      "alarm_count": 7,
       "stddev": 32.47,
       "cv_pct": 22.62,
       "overnight_avg": 128.24,
@@ -2434,7 +2406,7 @@
       "bolus_sum": 15.15,
       "carbs_sum": 140.0,
       "bolus_count": 5,
-      "alarm_count": 12,
+      "alarm_count": 15,
       "stddev": 32.32,
       "cv_pct": 21.78,
       "overnight_avg": 151.14,
@@ -2462,7 +2434,7 @@
       "bolus_sum": 18.9,
       "carbs_sum": 200.0,
       "bolus_count": 8,
-      "alarm_count": 6,
+      "alarm_count": 8,
       "stddev": 33.87,
       "cv_pct": 21.86,
       "overnight_avg": 165.6,
@@ -2490,7 +2462,7 @@
       "bolus_sum": 16.85,
       "carbs_sum": 165.0,
       "bolus_count": 6,
-      "alarm_count": 2,
+      "alarm_count": 3,
       "stddev": 58.42,
       "cv_pct": 35.27,
       "overnight_avg": 165.71,
@@ -2518,7 +2490,7 @@
       "bolus_sum": 24.95,
       "carbs_sum": 150.0,
       "bolus_count": 9,
-      "alarm_count": 5,
+      "alarm_count": 10,
       "stddev": 253.22,
       "cv_pct": 114.79,
       "overnight_avg": 433.74,
@@ -2531,26 +2503,54 @@
     },
     {
       "local_date": "2026-12-07",
-      "cgm_count": 80,
-      "avg_glucose": 185.5,
-      "median_glucose": 193.0,
-      "gmi": 7.75,
-      "tir_70_180": 41.25,
+      "cgm_count": 288,
+      "avg_glucose": 175.26,
+      "median_glucose": 178.5,
+      "gmi": 7.5,
+      "tir_70_180": 51.39,
       "very_high_pct": 0.0,
-      "high_pct": 58.75,
+      "high_pct": 48.61,
       "low_pct": 0.0,
       "very_low_pct": 0.0,
-      "total_insulin": 9.55,
-      "total_basal": 9.55,
+      "total_insulin": 47.2,
+      "total_basal": 27.25,
+      "total_bolus": 19.95,
+      "bolus_sum": 19.95,
+      "carbs_sum": 165.0,
+      "bolus_count": 7,
+      "alarm_count": 0,
+      "stddev": 33.91,
+      "cv_pct": 19.35,
+      "overnight_avg": 188.32,
+      "morning_avg": 170.58,
+      "afternoon_avg": 181.5,
+      "evening_avg": 160.65,
+      "overnight_low_pct": 0.0,
+      "morning_high_pct": 43.06,
+      "evening_high_pct": 38.89
+    },
+    {
+      "local_date": "2026-12-08",
+      "cgm_count": 80,
+      "avg_glucose": 140.15,
+      "median_glucose": 150.5,
+      "gmi": 6.66,
+      "tir_70_180": 100.0,
+      "very_high_pct": 0.0,
+      "high_pct": 0.0,
+      "low_pct": 0.0,
+      "very_low_pct": 0.0,
+      "total_insulin": 6.8,
+      "total_basal": 6.8,
       "total_bolus": 0.0,
       "bolus_sum": null,
       "carbs_sum": null,
       "bolus_count": 0,
       "alarm_count": 0,
-      "stddev": 28.28,
-      "cv_pct": 15.25,
-      "overnight_avg": 188.32,
-      "morning_avg": 160.12,
+      "stddev": 23.63,
+      "cv_pct": 16.86,
+      "overnight_avg": 137.25,
+      "morning_avg": 166.25,
       "afternoon_avg": null,
       "evening_avg": null,
       "overnight_low_pct": 0.0,
@@ -2559,35 +2559,6 @@
     }
   ],
   "joined30": [
-    {
-      "local_date": "2026-11-08",
-      "recovery_score": 60.0,
-      "hrv": 47.84,
-      "rhr": 50.0,
-      "sleep_performance": 89.0,
-      "sleep_efficiency": 94.11,
-      "asleep_hours": 8.12,
-      "respiratory_rate": 13.01,
-      "awake_hours": 0.51,
-      "light_sleep_hours": 4.29,
-      "deep_sleep_hours": 1.21,
-      "rem_sleep_hours": 2.63,
-      "sleep_cycle_count": 6,
-      "disturbances": 13,
-      "avg_glucose": 133.55,
-      "tir_70_180": 81.05,
-      "total_insulin": 36.2,
-      "carbs_sum": 180.0,
-      "stddev": 38.6,
-      "cv_pct": 28.9,
-      "overnight_avg": 174.94,
-      "morning_avg": 122.0,
-      "afternoon_avg": 122.76,
-      "evening_avg": 116.24,
-      "overnight_low_pct": 0.0,
-      "morning_high_pct": 2.78,
-      "evening_high_pct": 6.94
-    },
     {
       "local_date": "2026-11-09",
       "recovery_score": 86.0,
@@ -3415,14 +3386,43 @@
       "rem_sleep_hours": 1.83,
       "sleep_cycle_count": 6,
       "disturbances": 13,
-      "avg_glucose": 185.5,
-      "tir_70_180": 41.25,
-      "total_insulin": 9.55,
-      "carbs_sum": null,
-      "stddev": 28.28,
-      "cv_pct": 15.25,
+      "avg_glucose": 175.26,
+      "tir_70_180": 51.39,
+      "total_insulin": 47.2,
+      "carbs_sum": 165.0,
+      "stddev": 33.91,
+      "cv_pct": 19.35,
       "overnight_avg": 188.32,
-      "morning_avg": 160.12,
+      "morning_avg": 170.58,
+      "afternoon_avg": 181.5,
+      "evening_avg": 160.65,
+      "overnight_low_pct": 0.0,
+      "morning_high_pct": 43.06,
+      "evening_high_pct": 38.89
+    },
+    {
+      "local_date": "2026-12-08",
+      "recovery_score": 74.0,
+      "hrv": 53.14,
+      "rhr": 48.0,
+      "sleep_performance": 93.0,
+      "sleep_efficiency": 96.44,
+      "asleep_hours": 7.47,
+      "respiratory_rate": 13.3,
+      "awake_hours": 0.31,
+      "light_sleep_hours": 3.91,
+      "deep_sleep_hours": 1.39,
+      "rem_sleep_hours": 2.17,
+      "sleep_cycle_count": 4,
+      "disturbances": 13,
+      "avg_glucose": 140.15,
+      "tir_70_180": 100.0,
+      "total_insulin": 6.8,
+      "carbs_sum": null,
+      "stddev": 23.63,
+      "cv_pct": 16.86,
+      "overnight_avg": 137.25,
+      "morning_avg": 166.25,
       "afternoon_avg": null,
       "evening_avg": null,
       "overnight_low_pct": 0.0,
@@ -3707,122 +3707,122 @@
   "hourly_glucose": [
     {
       "hour": 0,
-      "avg_glucose": 153.18,
+      "avg_glucose": 153.41,
       "readings": 1059
     },
     {
       "hour": 1,
-      "avg_glucose": 164.71,
+      "avg_glucose": 164.72,
       "readings": 1077
     },
     {
       "hour": 2,
-      "avg_glucose": 180.89,
+      "avg_glucose": 180.77,
       "readings": 1087
     },
     {
       "hour": 3,
-      "avg_glucose": 181.4,
+      "avg_glucose": 181.83,
       "readings": 1080
     },
     {
       "hour": 4,
-      "avg_glucose": 176.74,
+      "avg_glucose": 177.11,
       "readings": 1087
     },
     {
       "hour": 5,
-      "avg_glucose": 168.39,
+      "avg_glucose": 168.6,
       "readings": 1080
     },
     {
       "hour": 6,
-      "avg_glucose": 157.75,
+      "avg_glucose": 157.8,
       "readings": 1054
     },
     {
       "hour": 7,
-      "avg_glucose": 145.84,
+      "avg_glucose": 145.6,
       "readings": 1054
     },
     {
       "hour": 8,
-      "avg_glucose": 145.6,
+      "avg_glucose": 145.09,
       "readings": 1060
     },
     {
       "hour": 9,
-      "avg_glucose": 167.29,
+      "avg_glucose": 165.84,
       "readings": 1054
     },
     {
       "hour": 10,
-      "avg_glucose": 157.79,
+      "avg_glucose": 156.79,
       "readings": 1051
     },
     {
       "hour": 11,
-      "avg_glucose": 150.36,
+      "avg_glucose": 151.26,
       "readings": 1052
     },
     {
       "hour": 12,
-      "avg_glucose": 157.08,
+      "avg_glucose": 157.38,
       "readings": 1042
     },
     {
       "hour": 13,
-      "avg_glucose": 162.2,
+      "avg_glucose": 162.71,
       "readings": 1043
     },
     {
       "hour": 14,
-      "avg_glucose": 170.52,
+      "avg_glucose": 170.39,
       "readings": 1056
     },
     {
       "hour": 15,
-      "avg_glucose": 166.23,
+      "avg_glucose": 167.63,
       "readings": 1060
     },
     {
       "hour": 16,
-      "avg_glucose": 159.68,
+      "avg_glucose": 160.79,
       "readings": 1050
     },
     {
       "hour": 17,
-      "avg_glucose": 148.57,
+      "avg_glucose": 148.84,
       "readings": 1045
     },
     {
       "hour": 18,
-      "avg_glucose": 155.41,
+      "avg_glucose": 156.58,
       "readings": 1048
     },
     {
       "hour": 19,
-      "avg_glucose": 132.05,
+      "avg_glucose": 131.73,
       "readings": 1062
     },
     {
       "hour": 20,
-      "avg_glucose": 141.62,
+      "avg_glucose": 141.25,
       "readings": 1051
     },
     {
       "hour": 21,
-      "avg_glucose": 147.18,
+      "avg_glucose": 146.97,
       "readings": 1037
     },
     {
       "hour": 22,
-      "avg_glucose": 158.97,
+      "avg_glucose": 159.98,
       "readings": 1039
     },
     {
       "hour": 23,
-      "avg_glucose": 156.73,
+      "avg_glucose": 156.51,
       "readings": 1052
     }
   ],
@@ -3830,152 +3830,152 @@
     "periods": {
       "last7": {
         "days": 7,
-        "avg_glucose": 166.87,
-        "tir_70_180": 72.16,
-        "high_pct": 23.82,
+        "avg_glucose": 164.93,
+        "tir_70_180": 75.64,
+        "high_pct": 20.39,
         "very_high_pct": 3.72,
-        "low_pct": 0.3,
+        "low_pct": 0.25,
         "very_low_pct": 0.0,
-        "gmi": 7.3,
-        "avg_total_insulin": 35.91,
-        "avg_basal": 20.03,
-        "avg_bolus": 15.89,
-        "avg_carbs": 170.0,
-        "avg_cv_pct": 36.18,
+        "gmi": 7.26,
+        "avg_total_insulin": 36.91,
+        "avg_basal": 20.65,
+        "avg_bolus": 16.26,
+        "avg_carbs": 168.33,
+        "avg_cv_pct": 35.95,
         "overnight_low_pct": 0.0,
-        "evening_avg": 150.91
+        "evening_avg": 153.51
       },
       "last14": {
         "days": 14,
-        "avg_glucose": 160.78,
-        "tir_70_180": 73.05,
-        "high_pct": 21.63,
+        "avg_glucose": 159.6,
+        "tir_70_180": 74.25,
+        "high_pct": 20.43,
         "very_high_pct": 3.88,
         "low_pct": 1.39,
         "very_low_pct": 0.05,
-        "gmi": 7.16,
-        "avg_total_insulin": 37.4,
-        "avg_basal": 20.76,
-        "avg_bolus": 16.64,
-        "avg_carbs": 161.38,
-        "avg_cv_pct": 32.07,
+        "gmi": 7.13,
+        "avg_total_insulin": 37.98,
+        "avg_basal": 20.95,
+        "avg_bolus": 17.03,
+        "avg_carbs": 162.54,
+        "avg_cv_pct": 32.45,
         "overnight_low_pct": 0.99,
-        "evening_avg": 151.73
+        "evening_avg": 153.97
       },
       "last30": {
         "days": 30,
-        "avg_glucose": 165.4,
-        "tir_70_180": 67.05,
-        "high_pct": 25.74,
+        "avg_glucose": 165.28,
+        "tir_70_180": 68.02,
+        "high_pct": 25.04,
         "very_high_pct": 5.82,
-        "low_pct": 1.25,
-        "very_low_pct": 0.14,
-        "gmi": 7.27,
-        "avg_total_insulin": 40.94,
-        "avg_basal": 22.68,
-        "avg_bolus": 18.26,
-        "avg_carbs": 163.62,
-        "avg_cv_pct": 29.82,
+        "low_pct": 1.01,
+        "very_low_pct": 0.12,
+        "gmi": 7.26,
+        "avg_total_insulin": 41.21,
+        "avg_basal": 22.88,
+        "avg_bolus": 18.33,
+        "avg_carbs": 163.1,
+        "avg_cv_pct": 29.56,
         "overnight_low_pct": 0.91,
-        "evening_avg": 157.97
+        "evening_avg": 159.5
       },
       "last90": {
         "days": 90,
-        "avg_glucose": 158.9,
-        "tir_70_180": 72.61,
-        "high_pct": 21.82,
-        "very_high_pct": 4.28,
-        "low_pct": 1.14,
+        "avg_glucose": 158.67,
+        "tir_70_180": 72.97,
+        "high_pct": 21.58,
+        "very_high_pct": 4.19,
+        "low_pct": 1.1,
         "very_low_pct": 0.16,
         "gmi": 7.11,
-        "avg_total_insulin": 42.03,
-        "avg_basal": 22.11,
-        "avg_bolus": 19.92,
-        "avg_carbs": 177.78,
-        "avg_cv_pct": 28.01,
+        "avg_total_insulin": 41.97,
+        "avg_basal": 22.16,
+        "avg_bolus": 19.81,
+        "avg_carbs": 177.5,
+        "avg_cv_pct": 27.8,
         "overnight_low_pct": 0.44,
-        "evening_avg": 148.63
+        "evening_avg": 148.8
       },
       "previous30": {
         "days": 30,
-        "avg_glucose": 155.81,
+        "avg_glucose": 155.7,
         "tir_70_180": 75.32,
-        "high_pct": 20.37,
+        "high_pct": 20.25,
         "very_high_pct": 3.03,
-        "low_pct": 1.11,
-        "very_low_pct": 0.16,
-        "gmi": 7.04,
-        "avg_total_insulin": 40.09,
-        "avg_basal": 21.22,
-        "avg_bolus": 18.87,
-        "avg_carbs": 179.73,
-        "avg_cv_pct": 27.01,
+        "low_pct": 1.26,
+        "very_low_pct": 0.14,
+        "gmi": 7.03,
+        "avg_total_insulin": 40.02,
+        "avg_basal": 21.25,
+        "avg_bolus": 18.77,
+        "avg_carbs": 178.03,
+        "avg_cv_pct": 27.05,
         "overnight_low_pct": 0.28,
-        "evening_avg": 145.8
+        "evening_avg": 145.85
       }
     },
     "deltas": {
-      "tir_70_180": -8.27,
-      "avg_glucose": 9.59,
+      "tir_70_180": -7.3,
+      "avg_glucose": 9.58,
       "gmi": 0.23,
-      "avg_cv_pct": 2.81,
-      "avg_total_insulin": 0.85,
-      "avg_carbs": -16.11
+      "avg_cv_pct": 2.51,
+      "avg_total_insulin": 1.19,
+      "avg_carbs": -14.93
     },
     "weekdays": [
       {
         "weekday": "Mon",
         "days": 13,
-        "avg_glucose": 164.31,
-        "tir_70_180": 68.9,
-        "high_pct": 25.21,
+        "avg_glucose": 163.52,
+        "tir_70_180": 69.68,
+        "high_pct": 24.43,
         "very_high_pct": 4.83,
         "low_pct": 0.81,
         "very_low_pct": 0.25,
-        "gmi": 7.24,
-        "avg_total_insulin": 40.28,
-        "avg_basal": 20.63,
-        "avg_bolus": 19.65,
-        "avg_carbs": 185.92,
-        "avg_cv_pct": 25.49,
+        "gmi": 7.22,
+        "avg_total_insulin": 43.18,
+        "avg_basal": 21.99,
+        "avg_bolus": 21.18,
+        "avg_carbs": 184.31,
+        "avg_cv_pct": 25.81,
         "overnight_low_pct": 0.92,
-        "evening_avg": 155.68
+        "evening_avg": 156.07
       },
       {
         "weekday": "Tue",
-        "days": 12,
-        "avg_glucose": 159.19,
-        "tir_70_180": 74.19,
-        "high_pct": 20.11,
-        "very_high_pct": 4.97,
-        "low_pct": 0.55,
-        "very_low_pct": 0.18,
-        "gmi": 7.12,
-        "avg_total_insulin": 43.02,
-        "avg_basal": 21.72,
-        "avg_bolus": 21.31,
+        "days": 13,
+        "avg_glucose": 157.72,
+        "tir_70_180": 76.18,
+        "high_pct": 18.56,
+        "very_high_pct": 4.59,
+        "low_pct": 0.51,
+        "very_low_pct": 0.16,
+        "gmi": 7.08,
+        "avg_total_insulin": 40.24,
+        "avg_basal": 20.57,
+        "avg_bolus": 19.67,
         "avg_carbs": 195.12,
-        "avg_cv_pct": 27.88,
-        "overnight_low_pct": 0.58,
+        "avg_cv_pct": 27.04,
+        "overnight_low_pct": 0.53,
         "evening_avg": 146.36
       },
       {
         "weekday": "Wed",
-        "days": 13,
-        "avg_glucose": 156.7,
-        "tir_70_180": 73.59,
-        "high_pct": 21.31,
-        "very_high_pct": 3.64,
-        "low_pct": 1.23,
-        "very_low_pct": 0.21,
-        "gmi": 7.06,
-        "avg_total_insulin": 43.83,
-        "avg_basal": 21.69,
-        "avg_bolus": 22.14,
-        "avg_carbs": 191.31,
-        "avg_cv_pct": 28.17,
+        "days": 12,
+        "avg_glucose": 157.24,
+        "tir_70_180": 73.22,
+        "high_pct": 22.16,
+        "very_high_pct": 3.31,
+        "low_pct": 1.08,
+        "very_low_pct": 0.23,
+        "gmi": 7.07,
+        "avg_total_insulin": 43.28,
+        "avg_basal": 21.83,
+        "avg_bolus": 21.45,
+        "avg_carbs": 191.42,
+        "avg_cv_pct": 27.24,
         "overnight_low_pct": 0.0,
-        "evening_avg": 148.31
+        "evening_avg": 148.56
       },
       {
         "weekday": "Thu",
@@ -4068,7 +4068,7 @@
         "bolus_sum": 14.5,
         "carbs_sum": 150.0,
         "bolus_count": 5,
-        "alarm_count": 52,
+        "alarm_count": 56,
         "stddev": 22.88,
         "cv_pct": 15.62,
         "overnight_avg": 149.42,
@@ -4210,7 +4210,7 @@
         "bolus_sum": 27.65,
         "carbs_sum": 160.0,
         "bolus_count": 17,
-        "alarm_count": 401,
+        "alarm_count": 416,
         "stddev": 56.32,
         "cv_pct": 27.52,
         "overnight_avg": 222.25,
@@ -4238,7 +4238,7 @@
         "bolus_sum": 28.75,
         "carbs_sum": 175.0,
         "bolus_count": 21,
-        "alarm_count": 227,
+        "alarm_count": 236,
         "stddev": 75.17,
         "cv_pct": 32.39,
         "overnight_avg": 311.9,
@@ -4266,7 +4266,7 @@
         "bolus_sum": 23.45,
         "carbs_sum": 130.0,
         "bolus_count": 9,
-        "alarm_count": 52,
+        "alarm_count": 57,
         "stddev": 75.55,
         "cv_pct": 41.07,
         "overnight_avg": 199.64,
@@ -4294,7 +4294,7 @@
         "bolus_sum": 25.85,
         "carbs_sum": 155.0,
         "bolus_count": 10,
-        "alarm_count": 42,
+        "alarm_count": 45,
         "stddev": 38.74,
         "cv_pct": 20.06,
         "overnight_avg": 165.76,
@@ -4352,7 +4352,7 @@
         "bolus_sum": 28.75,
         "carbs_sum": 175.0,
         "bolus_count": 21,
-        "alarm_count": 227,
+        "alarm_count": 236,
         "stddev": 75.17,
         "cv_pct": 32.39,
         "overnight_avg": 311.9,
@@ -4380,7 +4380,7 @@
         "bolus_sum": 24.95,
         "carbs_sum": 150.0,
         "bolus_count": 9,
-        "alarm_count": 5,
+        "alarm_count": 10,
         "stddev": 253.22,
         "cv_pct": 114.79,
         "overnight_avg": 433.74,
@@ -4408,7 +4408,7 @@
         "bolus_sum": 27.65,
         "carbs_sum": 160.0,
         "bolus_count": 17,
-        "alarm_count": 401,
+        "alarm_count": 416,
         "stddev": 56.32,
         "cv_pct": 27.52,
         "overnight_avg": 222.25,
@@ -4464,7 +4464,7 @@
         "bolus_sum": 25.85,
         "carbs_sum": 155.0,
         "bolus_count": 10,
-        "alarm_count": 42,
+        "alarm_count": 45,
         "stddev": 38.74,
         "cv_pct": 20.06,
         "overnight_avg": 165.76,
@@ -4522,7 +4522,7 @@
         "bolus_sum": 23.45,
         "carbs_sum": 130.0,
         "bolus_count": 9,
-        "alarm_count": 52,
+        "alarm_count": 57,
         "stddev": 75.55,
         "cv_pct": 41.07,
         "overnight_avg": 199.64,
@@ -4623,73 +4623,73 @@
         "label": "Total insulin vs same-day avg glucose",
         "x": "total_insulin",
         "y": "avg_glucose",
-        "r": 0.46,
+        "r": 0.7,
         "n": 30,
         "note": "Total daily insulin vs average glucose.",
-        "strength": 0.46
-      },
-      {
-        "label": "Carbs logged vs same-day avg glucose",
-        "x": "carbs_sum",
-        "y": "avg_glucose",
-        "r": -0.23,
-        "n": 29,
-        "note": "Carb load vs average glucose.",
-        "strength": 0.23
+        "strength": 0.7
       },
       {
         "label": "Glucose variability vs TIR",
         "x": "cv_pct",
         "y": "tir_70_180",
-        "r": -0.21,
+        "r": -0.28,
         "n": 30,
         "note": "Variability is usually a major TIR lever.",
-        "strength": 0.21
+        "strength": 0.28
       },
       {
         "label": "RHR vs same-day avg glucose",
         "x": "rhr",
         "y": "avg_glucose",
-        "r": 0.17,
+        "r": 0.22,
         "n": 30,
         "note": "Resting HR and average glucose relationship.",
-        "strength": 0.17
+        "strength": 0.22
       },
       {
-        "label": "Sleep performance vs same-day TIR",
-        "x": "sleep_performance",
-        "y": "tir_70_180",
-        "r": -0.13,
-        "n": 30,
-        "note": "Higher sleep performance days tended to align with TIR.",
-        "strength": 0.13
+        "label": "Carbs logged vs same-day avg glucose",
+        "x": "carbs_sum",
+        "y": "avg_glucose",
+        "r": -0.2,
+        "n": 29,
+        "note": "Carb load vs average glucose.",
+        "strength": 0.2
       },
       {
         "label": "Sleep hours vs same-day avg glucose",
         "x": "asleep_hours",
         "y": "avg_glucose",
-        "r": 0.13,
+        "r": 0.18,
         "n": 30,
         "note": "More sleep vs average glucose.",
-        "strength": 0.13
+        "strength": 0.18
       },
       {
         "label": "Recovery vs same-day TIR",
         "x": "recovery_score",
         "y": "tir_70_180",
-        "r": 0.1,
+        "r": 0.16,
         "n": 30,
         "note": "WHOOP recovery and glucose control moved together.",
-        "strength": 0.1
+        "strength": 0.16
       },
       {
         "label": "HRV vs same-day avg glucose",
         "x": "hrv",
         "y": "avg_glucose",
-        "r": -0.1,
+        "r": -0.15,
         "n": 30,
         "note": "HRV and average glucose relationship.",
-        "strength": 0.1
+        "strength": 0.15
+      },
+      {
+        "label": "Sleep performance vs same-day TIR",
+        "x": "sleep_performance",
+        "y": "tir_70_180",
+        "r": -0.07,
+        "n": 30,
+        "note": "Higher sleep performance days tended to align with TIR.",
+        "strength": 0.07
       }
     ],
     "workout_days": [
@@ -4894,8 +4894,8 @@
         "avg_hr": 115.0,
         "same_day_tir": 55.56,
         "same_day_avg_glucose": 220.6,
-        "next_day_tir": 41.25,
-        "next_day_avg_glucose": 185.5
+        "next_day_tir": 51.39,
+        "next_day_avg_glucose": 175.26
       }
     ],
     "workout_correlations": [
@@ -4906,7 +4906,7 @@
       },
       {
         "label": "Workout strain vs next-day avg glucose",
-        "r": -0.15,
+        "r": -0.16,
         "n": 17
       },
       {
@@ -4919,7 +4919,7 @@
       {
         "kind": "watch",
         "title": "Diabetes supply cadence",
-        "text": "Dexcom G7 sensors: last collected 2026-07-07 from CVS. Next fill is preordered for 2026-07-30 (-130 days from dashboard generation) and current supply is estimated through 2026-08-05. This is logistics tracking only; ordering stays David-confirmed.",
+        "text": "Dexcom G7 sensors: last collected 2026-07-07 from CVS. Next fill is preordered for 2026-07-30 (-131 days from dashboard generation) and current supply is estimated through 2026-08-05. This is logistics tracking only; ordering stays David-confirmed.",
         "stat": "Ready for pickup/refill"
       },
       {
@@ -4943,44 +4943,44 @@
       {
         "kind": "focus",
         "title": "Glucose control baseline",
-        "text": "Last 30 days: 67.05% time-in-range with average glucose 165.4 mg/dL and GMI about 7.27%.",
-        "stat": "67.05% TIR"
+        "text": "Last 30 days: 68.02% time-in-range with average glucose 165.28 mg/dL and GMI about 7.26%.",
+        "stat": "68.02% TIR"
       },
       {
         "kind": "win",
         "title": "Recent direction",
-        "text": "The last 7 days are 5.1 percentage points above your 30-day TIR baseline.",
-        "stat": "+5.1 pts"
+        "text": "The last 7 days are 7.6 percentage points above your 30-day TIR baseline.",
+        "stat": "+7.6 pts"
       },
       {
         "kind": "win",
         "title": "Stability / variability",
-        "text": "Average glucose variability is 29.82% CV over the last 30 days. Lower variability usually makes gym sessions, work focus, and parenting energy more predictable.",
-        "stat": "CV 29.82%"
+        "text": "Average glucose variability is 29.56% CV over the last 30 days. Lower variability usually makes gym sessions, work focus, and parenting energy more predictable.",
+        "stat": "CV 29.56%"
       },
       {
         "kind": "pattern",
         "title": "Total insulin vs same-day avg glucose",
-        "text": "Observed positive correlation r=0.46 across 30 paired days. Treat as a pattern to test, not proof of cause.",
-        "stat": "r=0.46"
-      },
-      {
-        "kind": "pattern",
-        "title": "Carbs logged vs same-day avg glucose",
-        "text": "Observed negative correlation r=-0.23 across 29 paired days. Treat as a pattern to test, not proof of cause.",
-        "stat": "r=-0.23"
+        "text": "Observed positive correlation r=0.7 across 30 paired days. Treat as a pattern to test, not proof of cause.",
+        "stat": "r=0.7"
       },
       {
         "kind": "pattern",
         "title": "Glucose variability vs TIR",
-        "text": "Observed negative correlation r=-0.21 across 30 paired days. Treat as a pattern to test, not proof of cause.",
-        "stat": "r=-0.21"
+        "text": "Observed negative correlation r=-0.28 across 30 paired days. Treat as a pattern to test, not proof of cause.",
+        "stat": "r=-0.28"
       },
       {
         "kind": "pattern",
         "title": "RHR vs same-day avg glucose",
-        "text": "Observed positive correlation r=0.17 across 30 paired days. Treat as a pattern to test, not proof of cause.",
-        "stat": "r=0.17"
+        "text": "Observed positive correlation r=0.22 across 30 paired days. Treat as a pattern to test, not proof of cause.",
+        "stat": "r=0.22"
+      },
+      {
+        "kind": "pattern",
+        "title": "Carbs logged vs same-day avg glucose",
+        "text": "Observed negative correlation r=-0.2 across 29 paired days. Treat as a pattern to test, not proof of cause.",
+        "stat": "r=-0.2"
       },
       {
         "kind": "performance",
@@ -5528,9 +5528,9 @@
         "buffer_days_at_next_fill_ready": 7,
         "status": "preordered",
         "notes": "David collected a 30-day supply from CVS on 2026-07-07 and preordered the next fill to be ready on 2026-07-30. Track refill cadence for eventual supply-ordering workflow. No autonomous ordering without David confirmation.",
-        "days_until_ready": -130,
-        "days_until_supply_runs_out": -124,
-        "days_since_last_collection": 153,
+        "days_until_ready": -131,
+        "days_until_supply_runs_out": -125,
+        "days_since_last_collection": 154,
         "urgency": "ready",
         "urgency_label": "Ready for pickup/refill"
       }
@@ -5549,9 +5549,9 @@
         "buffer_days_at_next_fill_ready": 7,
         "status": "preordered",
         "notes": "David collected a 30-day supply from CVS on 2026-07-07 and preordered the next fill to be ready on 2026-07-30. Track refill cadence for eventual supply-ordering workflow. No autonomous ordering without David confirmation.",
-        "days_until_ready": -130,
-        "days_until_supply_runs_out": -124,
-        "days_since_last_collection": 153,
+        "days_until_ready": -131,
+        "days_until_supply_runs_out": -125,
+        "days_since_last_collection": 154,
         "urgency": "ready",
         "urgency_label": "Ready for pickup/refill"
       }
@@ -5773,12 +5773,12 @@
   },
   "safety_note": "Trend summary and coaching context only \u2014 not dosing, diagnosis, or treatment advice. Verify against Dexcom/Glooko/Omnipod/WHOOP/Sutter source records and your clinical plan before making medical decisions.",
   "ladder_exercises": {
-    "workouts": 13,
-    "total_reps": 2636,
-    "total_volume_lb": 137000.0,
+    "workouts": 12,
+    "total_reps": 2332,
+    "total_volume_lb": 130200.0,
     "date_range": {
       "start": "2026-12-06",
-      "end": "2026-11-07"
+      "end": "2026-11-09"
     },
     "exercises": [
       "Angel Press",
@@ -5859,12 +5859,11 @@
       "Superhumans",
       "Swing",
       "Thruster (alternating)",
-      "Tricep Dip (Elevated)",
       "Tricep Kickback (Alt.)",
       "Tricep Pushup",
       "Zottman Curl"
     ],
-    "exercise_count": 82,
+    "exercise_count": 81,
     "by_exercise": {
       "Angel Press": [
         {
@@ -5927,25 +5926,11 @@
           "weight_lb": 30.0,
           "reps": 12,
           "bodyweight": false
-        },
-        {
-          "date": "2026-11-07",
-          "sets": 3,
-          "weight_lb": 30.0,
-          "reps": 12,
-          "bodyweight": false
         }
       ],
       "Bicycle Crunch": [
         {
           "date": "2026-12-06",
-          "sets": 3,
-          "weight_lb": null,
-          "reps": null,
-          "bodyweight": true
-        },
-        {
-          "date": "2026-11-07",
           "sets": 3,
           "weight_lb": null,
           "reps": null,
@@ -6060,13 +6045,6 @@
           "weight_lb": null,
           "reps": null,
           "bodyweight": true
-        },
-        {
-          "date": "2026-11-07",
-          "sets": null,
-          "weight_lb": null,
-          "reps": null,
-          "bodyweight": true
         }
       ],
       "Child's Pose To Upward Dog": [
@@ -6103,13 +6081,6 @@
           "weight_lb": 25.0,
           "reps": 10,
           "bodyweight": false
-        },
-        {
-          "date": "2026-11-07",
-          "sets": 3,
-          "weight_lb": 30.0,
-          "reps": 8,
-          "bodyweight": false
         }
       ],
       "Curl (biceps Static Hold Right)": [
@@ -6119,25 +6090,11 @@
           "weight_lb": 25.0,
           "reps": 10,
           "bodyweight": false
-        },
-        {
-          "date": "2026-11-07",
-          "sets": 3,
-          "weight_lb": 30.0,
-          "reps": 8,
-          "bodyweight": false
         }
       ],
       "Curl (hammer Eccentric Alternating)": [
         {
           "date": "2026-12-06",
-          "sets": 3,
-          "weight_lb": 30.0,
-          "reps": 12,
-          "bodyweight": false
-        },
-        {
-          "date": "2026-11-07",
           "sets": 3,
           "weight_lb": 30.0,
           "reps": 12,
@@ -6258,13 +6215,6 @@
           "weight_lb": 25.0,
           "reps": null,
           "bodyweight": false
-        },
-        {
-          "date": "2026-11-07",
-          "sets": 3,
-          "weight_lb": 40.0,
-          "reps": null,
-          "bodyweight": false
         }
       ],
       "Hammer Curl (Alternating)": [
@@ -6281,13 +6231,6 @@
           "date": "2026-12-06",
           "sets": 3,
           "weight_lb": 25.0,
-          "reps": 8,
-          "bodyweight": false
-        },
-        {
-          "date": "2026-11-07",
-          "sets": 3,
-          "weight_lb": 20.0,
           "reps": 8,
           "bodyweight": false
         }
@@ -6785,27 +6728,11 @@
           "bodyweight": false
         }
       ],
-      "Tricep Dip (Elevated)": [
-        {
-          "date": "2026-11-07",
-          "sets": 3,
-          "weight_lb": null,
-          "reps": 12,
-          "bodyweight": true
-        }
-      ],
       "Tricep Kickback (Alt.)": [
         {
           "date": "2026-12-06",
           "sets": 3,
           "weight_lb": 60.0,
-          "reps": 12,
-          "bodyweight": false
-        },
-        {
-          "date": "2026-11-07",
-          "sets": 3,
-          "weight_lb": 55.0,
           "reps": 12,
           "bodyweight": false
         }
@@ -7644,85 +7571,6 @@
           {
             "name": "Plank Jack",
             "sets": 1,
-            "weight_lb": null,
-            "reps": null,
-            "bodyweight": true
-          },
-          {
-            "name": "Child's Pose",
-            "sets": null,
-            "weight_lb": null,
-            "reps": null,
-            "bodyweight": true
-          }
-        ]
-      },
-      {
-        "date": "2026-11-07",
-        "title": "Coach Brian (Saturday \u2014 Arms + Core)",
-        "volume_reps": 304,
-        "volume_lb": 6800.0,
-        "exercise_count": 10,
-        "exercises": [
-          {
-            "name": "Bicep Curl",
-            "sets": 3,
-            "weight_lb": 30.0,
-            "reps": 12,
-            "bodyweight": false
-          },
-          {
-            "name": "Tricep Dip (Elevated)",
-            "sets": 3,
-            "weight_lb": null,
-            "reps": 12,
-            "bodyweight": true
-          },
-          {
-            "name": "Curl (hammer Eccentric Alternating)",
-            "sets": 3,
-            "weight_lb": 30.0,
-            "reps": 12,
-            "bodyweight": false
-          },
-          {
-            "name": "Tricep Kickback (Alt.)",
-            "sets": 3,
-            "weight_lb": 55.0,
-            "reps": 12,
-            "bodyweight": false
-          },
-          {
-            "name": "Curl (biceps Static Hold Right)",
-            "sets": 3,
-            "weight_lb": 30.0,
-            "reps": 8,
-            "bodyweight": false
-          },
-          {
-            "name": "Curl (biceps Static Hold Left)",
-            "sets": 3,
-            "weight_lb": 30.0,
-            "reps": 8,
-            "bodyweight": false
-          },
-          {
-            "name": "Hammer Curl to Press (Kneeling)",
-            "sets": 3,
-            "weight_lb": 20.0,
-            "reps": 8,
-            "bodyweight": false
-          },
-          {
-            "name": "Halo (Kneeling Alt.)",
-            "sets": 3,
-            "weight_lb": 40.0,
-            "reps": null,
-            "bodyweight": false
-          },
-          {
-            "name": "Bicycle Crunch",
-            "sets": 3,
             "weight_lb": null,
             "reps": null,
             "bodyweight": true
