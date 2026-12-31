@@ -224,6 +224,57 @@ td.num, th.num { text-align: right; white-space: nowrap; }
   .mix-rows { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .hero-num { font-size: 44px; }
 }
+
+/* nutrition */
+.nut-pick { display: flex; align-items: center; gap: 8px; margin: 0 0 12px; }
+.nut-pick label { color: var(--ink-2); font-size: 13px; }
+
+.nut-bars { display: grid; gap: 14px; margin: 4px 0 14px; }
+.nut-prog-h { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
+.nut-prog-h span { color: var(--ink-2); }
+.nut-prog-h b { font-variant-numeric: tabular-nums; margin-right: auto; }
+.nut-track { position: relative; height: 12px; border-radius: 6px; background: var(--grid); overflow: hidden; }
+.nut-band { position: absolute; top: 0; bottom: 0; background: rgba(31, 157, 90, 0.18); }
+.nut-fill { position: absolute; top: 3px; bottom: 3px; left: 0; border-radius: 4px; background: var(--c1); }
+.nut-fill.warn { background: var(--s-warn); } .nut-fill.good { background: var(--s-good); } .nut-fill.target { background: var(--s-target); }
+.nut-scale { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-top: 3px; }
+.nut-macros { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.nut-macros div { background: var(--surface-2); border: 1px solid var(--hair); border-radius: 8px; padding: 8px 10px; display: grid; gap: 2px; }
+.nut-macros span { font-size: 12px; color: var(--muted); }
+.nut-macros b { font-size: 18px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.nut-macros small { font-size: 12px; font-weight: 400; color: var(--ink-2); }
+.nut-macros em { font-style: normal; font-size: 11px; color: var(--ink-2); }
+.nut-tbl td.nut-meal { min-width: 180px; }
+.nut-tbl td.nut-time { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.nut-tag { display: inline-block; margin-left: 6px; padding: 1px 6px; border-radius: 999px; font-size: 11px; background: var(--grid); color: var(--ink-2); white-space: nowrap; }
+.nut-tag.low { background: #fdecec; color: var(--s-crit-ink); }
+tr.nut-low td { background: #fff8f8; }
+tr.nut-test td { color: var(--muted); }
+tr.nut-bad td { background: #fff6e0; }
+tr.nut-total td { font-weight: 600; border-top: 1px solid var(--hair); }
+tr.nut-sel td { background: var(--accent-wash); }
+@media (max-width: 760px) { .nut-macros { grid-template-columns: repeat(2, minmax(0, 1fr)); } .nut-tbl { font-size: 12px; } .nut-tbl td, .nut-tbl th { padding: 7px 6px; } }
+/* nutrition on phones: tables become stacked cards so nothing is cut off */
+.nut-cards { display: none; }
+@media (max-width: 760px) {
+  .nut-desk { display: none; }
+  .nut-cards { display: grid; gap: 8px; }
+  .nut-card { border: 1px solid var(--hair); border-radius: 10px; padding: 9px 11px; background: var(--surface); }
+  .nut-card.bad { background: #fff6e0; border-color: #f1dca6; }
+  .nut-card.low { background: #fff8f8; }
+  .nut-card.test { color: var(--muted); }
+  .nut-card.total { background: var(--surface-2); font-weight: 600; }
+  .nut-card-h { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; font-size: 13px; }
+  .nut-card-h .nut-time { color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .nut-card-h .nm { flex: 1 1 160px; min-width: 0; }
+  .nut-vals { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; margin-top: 6px; }
+  .nut-vals.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .nut-vals div { display: grid; gap: 1px; }
+  .nut-vals span { font-size: 10.5px; color: var(--muted); white-space: nowrap; }
+  .nut-vals b { font-size: 13px; font-weight: 500; font-variant-numeric: tabular-nums; }
+  .nut-card .chip { margin-top: 6px; }
+  .nut-card details.ex { margin-top: 4px; }
+}
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
 
@@ -435,6 +486,7 @@ const ICON = {
   training: '<path d="M2 6v4M4.5 4.5v7M11.5 4.5v7M14 6v4M4.5 8h7"/>',
   sleep: '<path d="M13.5 9.7A5.6 5.6 0 0 1 6.3 2.5a5.6 5.6 0 1 0 7.2 7.2Z"/>',
   patterns: '<rect x="2" y="2" width="5" height="5" rx="1"/><rect x="9" y="2" width="5" height="5" rx="1"/><rect x="2" y="9" width="5" height="5" rx="1"/><rect x="9" y="9" width="5" height="5" rx="1"/>',
+  nutrition: '<path d="M4 2v5a2 2 0 0 0 4 0V2M6 2v12M12.5 2c-1.2 1.5-1.5 4-1.5 6h3v6"/>',
   labs: '<path d="M6 1.8v4.4L2.6 12.4A1.2 1.2 0 0 0 3.7 14.2h8.6a1.2 1.2 0 0 0 1.1-1.8L10 6.2V1.8M5 1.8h6M4.6 9.6h6.8"/>',
   chat: '<path d="M2.5 3.5h11v7h-6l-3 2.5v-2.5h-2z"/>',
   plus: '<path d="M8 3v10M3 8h10"/>',
@@ -801,6 +853,7 @@ const VIEWS = [
   { id: 'sleep', name: 'Sleep & Recovery', icon: 'sleep', ranged: true },
   { id: 'patterns', name: 'Patterns', icon: 'patterns', ranged: true },
   { id: 'trio', name: 'Trio', icon: 'glucose', ranged: false },
+  { id: 'nutrition', name: 'Nutrition', icon: 'nutrition', ranged: false },
   { id: 'labs', name: 'Labs', icon: 'labs', ranged: false },
 ];
 
@@ -1531,7 +1584,7 @@ function viewTrio(root) {
 
   const traceDays = days.map(d => d[0]);
   if (!trioState.day || !traceDays.includes(trioState.day)) trioState.day = traceDays[traceDays.length - 1];
-  const sel = h('select', { class: 'select', 'aria-label': 'Day', onchange: e => { trioState.day = e.target.value; render(); } },
+  const sel = h('select', { class: 'select', id: 'nut-day', 'aria-label': 'Day', onchange: e => { trioState.day = e.target.value; render(); } },
     ...traceDays.map(d => h('option', { value: d, selected: d === trioState.day }, WD[dow(d)] + ' ' + fmtDY(d))));
   const traceHost = h('div', { class: 'chart' });
   const traceCard = card('Glucose with insulin, carbs, IOB and COB', 'Glucose trace with meal boluses (triangles), SMBs (dots), basal (bars at the bottom) and carbs (top). IOB and COB come from Trio loop status, available from Dec 29 12:19 PM PT. Shaded bands are temporary targets.', sel, traceHost,
@@ -1547,6 +1600,203 @@ function viewTrio(root) {
     if (!res.hasLoop) traceHost.append(h('p', { class: 'heath-src', style: 'margin-top:6px' }, 'No IOB/COB loop status for this day (Trio loop status is stored from Dec 29 12:19 PM PT).'));
   });
 }
+
+
+/* ---------- Nutrition ---------- */
+const nutState = { day: null, data: null, promise: null, at: 0 };
+function loadNutrition(force) {
+  if (!force && nutState.data && Date.now() - nutState.at < 60000) return Promise.resolve(nutState.data);
+  if (!nutState.promise) {
+    nutState.promise = fetch('nutrition.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(j => { nutState.data = j; nutState.at = Date.now(); return j; })
+      .catch(e => { if (nutState.data) return nutState.data; throw e; })
+      .finally(() => { nutState.promise = null; });
+  }
+  return nutState.promise;
+}
+const NUT_RECON = {
+  ok: ['good', 'Match'], mismatch: ['warn', 'Mismatch'], not_in_trio: ['crit', 'Not in Trio'],
+  test: ['none', 'Test, not food'], unknown: ['none', 'Carbs unknown'], no_trio_data: ['none', '—'],
+};
+const fg = v => v == null ? '—' : (Math.round(v * 10) / 10).toLocaleString(undefined, { maximumFractionDigits: 1 });
+const signedNut = v => v == null ? '—' : (v > 0 ? '+' : v < 0 ? '−' : '±') + fg(Math.abs(v));
+
+function nutBar(label, value, target, unit) {
+  const [lo, hi] = target;
+  const scale = Math.max(hi * 1.15, (value || 0) * 1.05, 1);
+  const pct = v => Math.max(0, Math.min(100, v / scale * 100)) + '%';
+  let cls = 'none', txt = 'No data';
+  if (value != null) {
+    if (value < lo) { cls = 'warn'; txt = fg(lo - value) + ' ' + unit + ' under target'; }
+    else if (value <= hi) { cls = 'good'; txt = 'In target'; }
+    else { cls = 'target'; txt = fg(value - hi) + ' ' + unit + ' over target'; }
+  }
+  return h('div', { class: 'nut-prog' },
+    h('div', { class: 'nut-prog-h' }, h('span', null, label), h('b', null, fg(value) + ' ' + unit), chip(cls, txt)),
+    h('div', { class: 'nut-track', role: 'img', 'aria-label': label + ' ' + fg(value) + ' ' + unit + ', target ' + lo + ' to ' + hi },
+      h('div', { class: 'nut-band', style: 'left:' + pct(lo) + ';width:calc(' + pct(hi) + ' - ' + pct(lo) + ')' }),
+      h('div', { class: 'nut-fill ' + cls, style: 'width:' + pct(value || 0) })),
+    h('div', { class: 'nut-scale' }, h('span', null, '0'), h('span', { class: 'nut-tgt' }, 'Target ' + lo.toLocaleString() + '–' + hi.toLocaleString() + ' ' + unit)));
+}
+
+const nutName = m => {
+  let n = m.name || '';
+  if (m.low_treatment) n = n.replace(/\s*\(.*\)\s*$/, '');
+  return n;
+};
+
+function nutCard(cls, time, name, tags, vals, extra) {
+  return h('div', { class: 'nut-card' + (cls ? ' ' + cls : '') },
+    h('div', { class: 'nut-card-h' }, time ? h('span', { class: 'nut-time' }, time) : null, h('span', { class: 'nm' }, name, ...(tags || []))),
+    vals ? h('div', { class: 'nut-vals' + (vals.length === 4 ? ' four' : '') }, ...vals.map(([k, v]) => h('div', null, h('span', null, k), h('b', null, v)))) : null,
+    extra || null);
+}
+function viewNutrition(root) {
+  root.append(h('div', { class: 'empty' }, h('p', null, 'Loading nutrition log…')));
+  loadNutrition().then(N => {
+    if (state.view !== 'nutrition') return;
+    root.replaceChildren();
+    renderNutrition(root, N);
+  }).catch(() => {
+    root.replaceChildren(h('div', { class: 'empty' }, h('p', null, 'The nutrition log (nutrition.json) could not be loaded. Refresh the page.')));
+  });
+}
+
+function renderNutrition(root, N) {
+  const T = N.targets, days = N.days || [];
+  const logged = days.filter(d => d.logged);
+  if (!logged.length) { root.append(h('div', { class: 'empty' }, h('p', null, 'No meals logged yet.'))); return; }
+  const today = isoPT(new Date());
+  const ids = days.map(d => d.date);
+  if (!nutState.day || !ids.includes(nutState.day)) nutState.day = ids.includes(today) ? today : logged[logged.length - 1].date;
+  const D0 = days.find(d => d.date === nutState.day);
+  const selDays = days.filter(d => d.logged || d.date >= addDays(today, -14) || d.date === nutState.day);
+  const sel = h('select', { class: 'select', 'aria-label': 'Day', onchange: e => { nutState.day = e.target.value; render(); } },
+    ...[...selDays].reverse().map(d => h('option', { value: d.date, selected: d.date === nutState.day }, WD[dow(d.date)] + ' ' + fmtD(d.date) + (d.logged ? '' : ' (not logged)'))));
+
+  const typeTxt = D0.day_type === 'rest' ? 'Rest day' : D0.day_type === 'training' ? 'Training day' : 'Day type not set (training-day calorie target shown)';
+  const tot = D0.totals || {};
+  const kTarget = D0.kcal_target || T.kcal_training;
+
+  // totals
+  const totalsCard = card(fmtDY(D0.date) + ' totals', (D0.label ? D0.label + ' · ' : '') + typeTxt + '. Totals are summed from the logged rows.', null,
+    D0.logged ? h('div', { class: 'nut-bars' }, nutBar('Calories', tot.kcal, kTarget, 'kcal'), nutBar('Protein', tot.protein, T.protein_g, 'g'))
+      : h('div', { class: 'empty' }, h('p', null, 'Nothing logged for this day.')),
+    h('div', { class: 'nut-macros' },
+      h('div', null, h('span', null, 'Carbs'), h('b', null, fg(tot.carbs), h('small', null, ' g'))),
+      h('div', null, h('span', null, 'Fat'), h('b', null, fg(tot.fat), h('small', null, ' g'))),
+      h('div', null, h('span', null, 'Trio carbs'), h('b', null, fg(D0.trio_total), h('small', null, ' g'))),
+      h('div', null, h('span', null, 'Low treatments'), h('b', null, String(D0.low_treatments || 0)), h('em', null, D0.low_treatments ? fg(D0.low_treatment_carbs) + ' g carbs' : ''))),
+    D0.incomplete_rows ? h('p', { class: 'heath-src' }, plural(D0.incomplete_rows, 'row') + ' with a missing value; totals may be low.') : null);
+
+  // meals
+  const mealRows = (D0.meals || []).map(m => h('tr', { class: m.not_food ? 'nut-test' : m.low_treatment ? 'nut-low' : null },
+    h('td', { class: 'nut-time' }, m.time || '—'),
+    h('td', { class: 'nut-meal' }, h('span', null, nutName(m)),
+      m.low_treatment ? h('span', { class: 'nut-tag low' }, 'Low treatment') : null,
+      m.not_food ? h('span', { class: 'nut-tag' }, 'Not food') : null,
+      m.notes ? h('details', { class: 'ex' }, h('summary', null, 'Notes'), h('div', null, m.notes)) : null),
+    h('td', { class: 'num' }, m.not_food ? '—' : fg(m.kcal)),
+    h('td', { class: 'num' }, m.not_food ? '—' : fg(m.protein)),
+    h('td', { class: 'num' }, m.not_food ? '—' : fg(m.carbs)),
+    h('td', { class: 'num' }, m.not_food ? '—' : fg(m.fat)),
+    h('td', { class: 'num' }, m.trio_g == null ? (m.trio_text || '—') : fg(m.trio_g))));
+  if (D0.logged) mealRows.push(h('tr', { class: 'nut-total' }, h('td', null, ''), h('td', null, 'Day total'),
+    h('td', { class: 'num' }, fg(tot.kcal)), h('td', { class: 'num' }, fg(tot.protein)), h('td', { class: 'num' }, fg(tot.carbs)), h('td', { class: 'num' }, fg(tot.fat)),
+    h('td', { class: 'num' }, fg(D0.trio_total))));
+  const mealTbl = h('table', { class: 'nut-tbl' },
+    h('thead', null, h('tr', null, h('th', null, 'Time'), h('th', null, 'Meal'), h('th', { class: 'num' }, 'kcal'), h('th', { class: 'num' }, 'Protein g'), h('th', { class: 'num' }, 'Carbs g'), h('th', { class: 'num' }, 'Fat g'), h('th', { class: 'num' }, 'Trio carbs g'))),
+    h('tbody', null, ...mealRows));
+
+  // reconciliation
+  const recRows = (D0.meals || []).map(m => {
+    const [cls, lab] = NUT_RECON[m.recon] || ['none', m.recon || '—'];
+    const bad = m.recon === 'mismatch' || m.recon === 'not_in_trio';
+    return h('tr', { class: bad ? 'nut-bad' : null },
+      h('td', { class: 'nut-time' }, m.time || '—'),
+      h('td', { class: 'nut-meal' }, nutName(m), m.low_treatment ? h('span', { class: 'nut-tag low' }, 'Low treatment') : null),
+      h('td', { class: 'num' }, m.not_food ? '—' : fg(m.carbs)),
+      h('td', { class: 'num' }, m.trio_g == null ? '—' : fg(m.trio_g) + (m.trio_times && m.trio_times.length ? ' @ ' + m.trio_times.join(', ') : '')),
+      h('td', { class: 'num' }, m.not_food || m.trio_g == null || m.carbs == null ? '—' : signedNut(m.trio_g - m.carbs)),
+      h('td', null, chip(cls, lab)));
+  });
+  (D0.trio_unmatched || []).forEach(e => recRows.push(h('tr', { class: D0.logged ? 'nut-bad' : null },
+    h('td', { class: 'nut-time' }, e.time), h('td', { class: 'nut-meal' }, 'Trio entry with no logged meal' + (e.note ? ' (' + e.note + ')' : '')),
+    h('td', { class: 'num' }, '—'), h('td', { class: 'num' }, fg(e.grams) + ' @ ' + e.time), h('td', { class: 'num' }, '—'),
+    h('td', null, chip(D0.logged ? 'crit' : 'none', D0.logged ? 'No meal logged' : 'Day not logged')))));
+  if (D0.logged && D0.trio_total != null) recRows.push(h('tr', { class: 'nut-total' }, h('td', null, ''), h('td', null, 'Day total'),
+    h('td', { class: 'num' }, fg(tot.carbs)), h('td', { class: 'num' }, fg(D0.trio_total) + (D0.trio_test_g ? ' (incl. ' + fg(D0.trio_test_g) + ' g test)' : '')),
+    h('td', { class: 'num' }, signedNut(D0.carb_gap)), h('td', null, '')));
+  const recTbl = h('table', { class: 'nut-tbl' },
+    h('thead', null, h('tr', null, h('th', null, 'Time'), h('th', null, 'Meal'), h('th', { class: 'num' }, 'Logged carbs g'), h('th', { class: 'num' }, 'Trio g'), h('th', { class: 'num' }, 'Trio − logged'), h('th', null, 'Check'))),
+    h('tbody', null, ...recRows));
+  const noTrio = D0.trio_total == null;
+
+  // history: 14 days ending today (or the selected day if later)
+  const end = today > logged[logged.length - 1].date ? today : logged[logged.length - 1].date;
+  const hist = [];
+  for (let i = 13; i >= 0; i--) { const d = addDays(end, -i); hist.push({ date: d, rec: days.find(x => x.date === d) || null }); }
+  const kcalHost = h('div', { class: 'chart' }), protHost = h('div', { class: 'chart' });
+  const histTbl = h('table', { class: 'nut-tbl' },
+    h('thead', null, h('tr', null, h('th', null, 'Day'), h('th', null, 'Type'), h('th', { class: 'num' }, 'kcal'), h('th', { class: 'num' }, 'Protein g'), h('th', { class: 'num' }, 'Carbs g'), h('th', { class: 'num' }, 'Fat g'), h('th', { class: 'num' }, 'Trio carbs g'), h('th', { class: 'num' }, 'Lows treated'))),
+    h('tbody', null, ...[...hist].reverse().map(({ date, rec }) => h('tr', { class: date === nutState.day ? 'nut-sel' : null, onclick: rec ? () => { nutState.day = date; render(); } : null, style: rec ? 'cursor:pointer' : null },
+      h('td', null, WD[dow(date)] + ' ' + fmtD(date)),
+      h('td', null, rec && rec.logged ? (rec.day_type === 'unknown' ? '—' : rec.day_type === 'rest' ? 'Rest' : 'Training') : 'Not logged'),
+      h('td', { class: 'num' }, rec && rec.logged ? fg(rec.totals.kcal) : '—'),
+      h('td', { class: 'num' }, rec && rec.logged ? fg(rec.totals.protein) : '—'),
+      h('td', { class: 'num' }, rec && rec.logged ? fg(rec.totals.carbs) : '—'),
+      h('td', { class: 'num' }, rec && rec.logged ? fg(rec.totals.fat) : '—'),
+      h('td', { class: 'num' }, rec ? fg(rec.trio_total) : '—'),
+      h('td', { class: 'num' }, rec && rec.logged ? String(rec.low_treatments || 0) : '—')))));
+
+  root.append(
+    h('div', { class: 'nut-pick' }, h('label', { for: 'nut-day' }, 'Day'), sel),
+    totalsCard,
+    h('div', { style: 'margin-top:16px' }, card('Trio vs logged carbs', noTrio ? 'No Trio carb records for this day.' : 'Each logged row is paired with the Trio carb entry closest in time. A gap of more than 3 g is highlighted, as are Trio entries with no logged meal.', null,
+        h('div', { class: 'tbl-wrap nut-desk' }, recTbl),
+        h('div', { class: 'nut-cards' }, ...(D0.meals || []).map(m => {
+          const [cls, lab] = NUT_RECON[m.recon] || ['none', m.recon || '—'];
+          const bad = m.recon === 'mismatch' || m.recon === 'not_in_trio';
+          return nutCard(bad ? 'bad' : m.low_treatment ? 'low' : m.not_food ? 'test' : '', m.time || '', nutName(m),
+            [m.low_treatment ? h('span', { class: 'nut-tag low' }, 'Low treatment') : null],
+            [['Logged carbs', m.not_food ? '—' : fg(m.carbs)], ['Trio g', m.trio_g == null ? '—' : fg(m.trio_g) + (m.trio_times && m.trio_times.length ? ' @ ' + m.trio_times.join(', ') : '')], ['Trio − logged', m.not_food || m.trio_g == null || m.carbs == null ? '—' : signedNut(m.trio_g - m.carbs)]],
+            chip(cls, lab));
+        }), ...(D0.trio_unmatched || []).map(e => nutCard(D0.logged ? 'bad' : '', e.time, 'Trio entry with no logged meal' + (e.note ? ' (' + e.note + ')' : ''), [], [['Trio g', fg(e.grams)]], chip(D0.logged ? 'crit' : 'none', D0.logged ? 'No meal logged' : 'Day not logged'))),
+        D0.logged && D0.trio_total != null ? nutCard('total', '', 'Day total', [], [['Logged carbs', fg(tot.carbs)], ['Trio g', fg(D0.trio_total) + (D0.trio_test_g ? ' (incl. ' + fg(D0.trio_test_g) + ' g test)' : '')], ['Trio − logged', signedNut(D0.carb_gap)]]) : null))),
+    h('div', { style: 'margin-top:16px' }, card('Meals', 'From the Daily Food Log. Low treatments (glucose tablets, mini Cokes) are marked and counted in the totals.', null, h('div', { class: 'tbl-wrap nut-desk' }, mealTbl),
+        h('div', { class: 'nut-cards' }, ...(D0.meals || []).map(m => nutCard(m.not_food ? 'test' : m.low_treatment ? 'low' : '', m.time || '', nutName(m),
+          [m.low_treatment ? h('span', { class: 'nut-tag low' }, 'Low treatment') : null, m.not_food ? h('span', { class: 'nut-tag' }, 'Not food') : null],
+          m.not_food ? [['Trio carbs g', fg(m.trio_g)]] : [['kcal', fg(m.kcal)], ['Protein', fg(m.protein)], ['Carbs', fg(m.carbs)], ['Fat', fg(m.fat)], ['Trio carbs', m.trio_g == null ? '—' : fg(m.trio_g)]],
+          m.notes ? h('details', { class: 'ex' }, h('summary', null, 'Notes'), h('div', null, m.notes)) : null)),
+          D0.logged ? nutCard('total', '', 'Day total', [], [['kcal', fg(tot.kcal)], ['Protein', fg(tot.protein)], ['Carbs', fg(tot.carbs)], ['Fat', fg(tot.fat)], ['Trio carbs', fg(D0.trio_total)]]) : null))),
+    h('div', { class: 'grid g-2', style: 'margin-top:16px' },
+      card('Calories, last 14 days', 'Shaded band: training-day target ' + T.kcal_training.join('–') + ' kcal (rest days ' + T.kcal_rest.join('–') + ').', null, kcalHost),
+      card('Protein, last 14 days', 'Shaded band: target ' + T.protein_g.join('–') + ' g.', null, protHost)),
+    h('div', { style: 'margin-top:16px' }, card('Daily history', 'Tap a day to open it above.', null, h('div', { class: 'tbl-wrap nut-desk' }, histTbl),
+      h('div', { class: 'nut-cards' }, ...[...hist].reverse().map(({ date, rec }) => {
+        const c = nutCard(date === nutState.day ? 'total' : '', '', WD[dow(date)] + ' ' + fmtD(date) + ' · ' + (rec && rec.logged ? (rec.day_type === 'unknown' ? 'type not set' : rec.day_type === 'rest' ? 'Rest' : 'Training') : 'Not logged'), [],
+          [['kcal', rec && rec.logged ? fg(rec.totals.kcal) : '—'], ['Protein', rec && rec.logged ? fg(rec.totals.protein) : '—'], ['Carbs', rec && rec.logged ? fg(rec.totals.carbs) : '—'], ['Fat', rec && rec.logged ? fg(rec.totals.fat) : '—'], ['Trio carbs', rec ? fg(rec.trio_total) : '—']]);
+        if (rec) { c.style.cursor = 'pointer'; c.addEventListener('click', () => { nutState.day = date; render(); }); }
+        return c;
+      })))),
+    h('p', { class: 'heath-src', style: 'margin-top:10px' }, 'Log updated ' + (N.log_updated_pt ? fmtStamp(N.log_updated_pt) : '—') + ' · published ' + (N.generated_pt ? fmtStamp(N.generated_pt) : '—') + '. ' + (T.note || '')));
+
+  requestAnimationFrame(() => {
+    const mk = (key, band, color) => hist.map(({ date, rec }) => {
+      const v = rec && rec.logged ? rec.totals[key] : null;
+      return { label: fmtD(date), value: v, color: date === nutState.day ? 'var(--accent)' : color,
+        tip: { head: WD[dow(date)] + ' ' + fmtDY(date), rows: [{ label: key === 'kcal' ? 'Calories' : 'Protein', value: v == null ? 'Not logged' : fg(v) + (key === 'kcal' ? ' kcal' : ' g'), color }] } };
+    });
+    columns(kcalHost, { items: mk('kcal', T.kcal_training, 'var(--c1)'), height: 220, band: T.kcal_training, yMax: Math.max(T.kcal_training[1] * 1.15, ...hist.map(x => ((x.rec && x.rec.logged && x.rec.totals.kcal) || 0) * 1.1)) });
+    columns(protHost, { items: mk('protein', T.protein_g, 'var(--c3)'), height: 220, band: T.protein_g, yMax: Math.max(T.protein_g[1] * 1.25, ...hist.map(x => ((x.rec && x.rec.logged && x.rec.totals.protein) || 0) * 1.1)), fmt: v => v + 'g' });
+  });
+}
+setInterval(() => {
+  if (state.view !== 'nutrition' || document.hidden) return;
+  const before = nutState.data && JSON.stringify(nutState.data.days);
+  loadNutrition(true).then(N => { if (state.view === 'nutrition' && JSON.stringify(N.days) !== before) render(); }).catch(() => {});
+}, 60000);
 
 /* ---------- shell ---------- */
 const nav = document.getElementById('nav'), viewEl = document.getElementById('view');
@@ -1582,6 +1832,7 @@ const SUBS = {
   sleep: () => 'WHOOP recovery and sleep against your targets',
   patterns: () => 'Find what drives your numbers',
   trio: () => 'Trio closed loop since Dec 21: insulin split, carbs, and glucose with IOB and COB',
+  nutrition: () => 'Meals, calories and macros from the food log, checked against Trio carb entries',
   labs: () => 'Labs, Sutter visit history and what is due',
 };
 function render() {
@@ -1593,7 +1844,7 @@ function render() {
   hideTip();
   const root = h('div');
   viewEl.replaceChildren(root);
-  ({ today: viewToday, glucose: viewGlucose, training: viewTraining, sleep: viewSleep, patterns: viewPatterns, trio: viewTrio, labs: viewLabs })[v.id](root);
+  ({ today: viewToday, glucose: viewGlucose, training: viewTraining, sleep: viewSleep, patterns: viewPatterns, trio: viewTrio, nutrition: viewNutrition, labs: viewLabs })[v.id](root);
 }
 document.getElementById('cmp').addEventListener('change', e => { state.compare = e.target.checked; render(); });
 const hv = (location.hash || '').slice(1);
