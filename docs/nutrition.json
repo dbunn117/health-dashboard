@@ -1,6 +1,6 @@
 {
- "generated_pt": "2026-12-31T14:28:22-08:00",
- "log_updated_pt": "2026-12-31T13:48:51-08:00",
+ "generated_pt": "2026-12-31T15:14:11-08:00",
+ "log_updated_pt": "2026-12-31T15:14:07-08:00",
  "trio_synced_pt": "2026-12-31T14:26:27-08:00",
  "targets": {
   "protein_g": [
@@ -4500,13 +4500,53 @@
      "diff": -1.0,
      "recon": "ok",
      "flags": []
+    },
+    {
+     "time": "15:01",
+     "name": "TRUEplus glucose tablets ×4 (post-lunch low treatment; 124 at 14:49 → 95↓ at 14:59 with 3.8 U IOB after 6 U lunch bolus + run sensitivity)",
+     "kcal": 64.0,
+     "protein": 0.0,
+     "carbs": 16.0,
+     "fat": 0.0,
+     "approx": false,
+     "missing": [],
+     "trio_text": "15 g @ 15:01 ✓",
+     "low_treatment": true,
+     "not_food": false,
+     "notes": "Reported by David 15:13. Heather advised 20 g tabs + 1 slice bread; he took 4 tabs.",
+     "trio_g": null,
+     "trio_times": [],
+     "recon": "not_in_trio",
+     "flags": [
+      "No Trio carb entry"
+     ]
+    },
+    {
+     "time": "~15:10",
+     "name": "3rd coffee with ⅓ cup Fairlife whole milk",
+     "kcal": 50.0,
+     "protein": 4.3,
+     "carbs": 2.0,
+     "fat": 2.7,
+     "approx": false,
+     "missing": [],
+     "trio_text": "none (by design)",
+     "low_treatment": false,
+     "not_food": false,
+     "notes": "Reported 15:13.",
+     "trio_g": null,
+     "trio_times": [],
+     "recon": "not_in_trio",
+     "flags": [
+      "No Trio carb entry"
+     ]
     }
    ],
    "totals": {
-    "kcal": 1162.0,
-    "protein": 102.3,
-    "carbs": 129.0,
-    "fat": 24.7
+    "kcal": 1276.0,
+    "protein": 106.6,
+    "carbs": 147.0,
+    "fat": 27.4
    },
    "totals_approx": false,
    "incomplete_rows": 0,
@@ -4533,10 +4573,10 @@
     }
    ],
    "trio_unmatched": [],
-   "carb_gap": -2.0,
-   "low_treatments": 1,
-   "low_treatment_carbs": 16.0,
-   "mismatches": 1
+   "carb_gap": -20.0,
+   "low_treatments": 2,
+   "low_treatment_carbs": 32.0,
+   "mismatches": 3
   }
  ]
 }
