@@ -1,6 +1,6 @@
 {
- "generated_pt": "2026-12-30T22:52:16-08:00",
- "log_updated_pt": "2026-12-30T22:48:33-08:00",
+ "generated_pt": "2026-12-30T23:02:45-08:00",
+ "log_updated_pt": "2026-12-30T23:02:45-08:00",
  "trio_synced_pt": "2026-12-30T22:20:26-08:00",
  "targets": {
   "protein_g": [
@@ -4262,12 +4262,32 @@
      "diff": -1.0,
      "recon": "ok",
      "flags": []
+    },
+    {
+     "time": "22:58",
+     "name": "TRUEplus glucose tablets ×4 (bedtime low treatment, 77↘ at 22:54, IOB 1.5)",
+     "kcal": 64.0,
+     "protein": 0.0,
+     "carbs": 16.0,
+     "fat": 0.0,
+     "approx": false,
+     "missing": [],
+     "trio_text": "not entered",
+     "low_treatment": true,
+     "not_food": false,
+     "notes": "Reported 23:02.",
+     "trio_g": null,
+     "trio_times": [],
+     "recon": "not_in_trio",
+     "flags": [
+      "No Trio carb entry"
+     ]
     }
    ],
    "totals": {
-    "kcal": 2460.0,
+    "kcal": 2524.0,
     "protein": 198.0,
-    "carbs": 274.0,
+    "carbs": 290.0,
     "fat": 72.0
    },
    "totals_approx": false,
@@ -4337,10 +4357,10 @@
     }
    ],
    "trio_unmatched": [],
-   "carb_gap": -38.0,
-   "low_treatments": 3,
-   "low_treatment_carbs": 48.0,
-   "mismatches": 3
+   "carb_gap": -54.0,
+   "low_treatments": 4,
+   "low_treatment_carbs": 64.0,
+   "mismatches": 4
   }
  ]
 }
