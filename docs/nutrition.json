@@ -1,6 +1,6 @@
 {
- "generated_pt": "2026-12-31T10:20:11-08:00",
- "log_updated_pt": "2026-12-31T08:00:56-08:00",
+ "generated_pt": "2026-12-31T10:32:07-08:00",
+ "log_updated_pt": "2026-12-31T10:32:07-08:00",
  "trio_synced_pt": "2026-12-31T10:20:11-08:00",
  "targets": {
   "protein_g": [
@@ -4398,31 +4398,73 @@
   },
   {
    "date": "2026-12-31",
-   "label": "",
-   "logged": false,
-   "day_type": "unknown",
+   "label": "Training day (easy 10K run ~11:45)",
+   "logged": true,
+   "day_type": "training",
    "kcal_target": [
-    2350,
-    2550
+    2650,
+    2800
    ],
    "protein_target": [
     175,
     195
    ],
    "carbs_target": [
-    210,
-    260
+    275,
+    325
    ],
    "fat_target": [
     70,
     85
    ],
-   "meals": [],
+   "meals": [
+    {
+     "time": "09:03",
+     "name": "Usual breakfast bowl + coffee (¾ cup oats, ½ cup almond milk, ¾ cup egg whites, 1 scoop Naked PB powder; coffee with ⅓ cup Fairlife whole)",
+     "kcal": 450.0,
+     "protein": 41.0,
+     "carbs": 48.0,
+     "fat": 11.0,
+     "approx": false,
+     "missing": [],
+     "trio_text": "50 g @ 09:03 ✓",
+     "low_treatment": false,
+     "not_food": false,
+     "notes": "Later than usual (normally 7:45–8:45). Almond milk ½ cup confirmed by David 10:31.",
+     "trio_g": 50.0,
+     "trio_times": [
+      "09:03"
+     ],
+     "diff": 2.0,
+     "recon": "ok",
+     "flags": []
+    },
+    {
+     "time": "~10:30",
+     "name": "2nd coffee with ⅓ cup Fairlife whole milk",
+     "kcal": 50.0,
+     "protein": 4.3,
+     "carbs": 2.0,
+     "fat": 2.7,
+     "approx": false,
+     "missing": [],
+     "trio_text": "none (by design)",
+     "low_treatment": false,
+     "not_food": false,
+     "notes": "Provisional: usually 10–11 AM; time not confirmed.",
+     "trio_g": null,
+     "trio_times": [],
+     "recon": "not_in_trio",
+     "flags": [
+      "No Trio carb entry"
+     ]
+    }
+   ],
    "totals": {
-    "kcal": null,
-    "protein": null,
-    "carbs": null,
-    "fat": null
+    "kcal": 500.0,
+    "protein": 45.3,
+    "carbs": 50.0,
+    "fat": 13.7
    },
    "totals_approx": false,
    "incomplete_rows": 0,
@@ -4433,17 +4475,11 @@
      "time": "09:03",
      "grams": 50.0,
      "note": "",
-     "matched": false
+     "matched": true
     }
    ],
-   "trio_unmatched": [
-    {
-     "time": "09:03",
-     "grams": 50.0,
-     "note": ""
-    }
-   ],
-   "carb_gap": null,
+   "trio_unmatched": [],
+   "carb_gap": 0.0,
    "low_treatments": 0,
    "low_treatment_carbs": 0.0,
    "mismatches": 1
