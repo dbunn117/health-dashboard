@@ -1,7 +1,7 @@
 {
- "generated_pt": "2026-12-31T15:14:11-08:00",
+ "generated_pt": "2026-12-31T15:20:05-08:00",
  "log_updated_pt": "2026-12-31T15:14:07-08:00",
- "trio_synced_pt": "2026-12-31T14:26:27-08:00",
+ "trio_synced_pt": "2026-12-31T15:20:05-08:00",
  "targets": {
   "protein_g": [
    175,
@@ -4514,12 +4514,13 @@
      "low_treatment": true,
      "not_food": false,
      "notes": "Reported by David 15:13. Heather advised 20 g tabs + 1 slice bread; he took 4 tabs.",
-     "trio_g": null,
-     "trio_times": [],
-     "recon": "not_in_trio",
-     "flags": [
-      "No Trio carb entry"
-     ]
+     "trio_g": 15.0,
+     "trio_times": [
+      "15:01"
+     ],
+     "diff": -1.0,
+     "recon": "ok",
+     "flags": []
     },
     {
      "time": "~15:10",
@@ -4550,7 +4551,7 @@
    },
    "totals_approx": false,
    "incomplete_rows": 0,
-   "trio_total": 127.0,
+   "trio_total": 142.0,
    "trio_test_g": 0,
    "trio_entries": [
     {
@@ -4570,13 +4571,19 @@
      "grams": 62.0,
      "note": "",
      "matched": true
+    },
+    {
+     "time": "15:01",
+     "grams": 15.0,
+     "note": "",
+     "matched": true
     }
    ],
    "trio_unmatched": [],
-   "carb_gap": -20.0,
+   "carb_gap": -5.0,
    "low_treatments": 2,
    "low_treatment_carbs": 32.0,
-   "mismatches": 3
+   "mismatches": 2
   }
  ]
 }
