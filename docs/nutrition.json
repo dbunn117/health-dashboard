@@ -1,7 +1,7 @@
 {
- "generated_pt": "2026-12-30T23:09:00-08:00",
+ "generated_pt": "2026-12-30T23:20:56-08:00",
  "log_updated_pt": "2026-12-30T23:09:00-08:00",
- "trio_synced_pt": "2026-12-30T22:20:26-08:00",
+ "trio_synced_pt": "2026-12-30T23:20:56-08:00",
  "targets": {
   "protein_g": [
    175,
@@ -4276,12 +4276,13 @@
      "low_treatment": true,
      "not_food": false,
      "notes": "Reported 23:02.",
-     "trio_g": null,
-     "trio_times": [],
-     "recon": "not_in_trio",
-     "flags": [
-      "No Trio carb entry"
-     ]
+     "trio_g": 15.0,
+     "trio_times": [
+      "23:02"
+     ],
+     "diff": -1.0,
+     "recon": "ok",
+     "flags": []
     },
     {
      "time": "23:07",
@@ -4296,12 +4297,13 @@
      "low_treatment": false,
      "not_food": false,
      "notes": "Advised entering 25 g (≈13 g offset by 1.3 U IOB). Bread per label: 80 kcal/4 P/15 C/2 F per 32 g slice. Apple ~95/0.5/25/0.3 est.; PB ~95/3/3/8 est.",
-     "trio_g": null,
-     "trio_times": [],
-     "recon": "not_in_trio",
-     "flags": [
-      "No Trio carb entry"
-     ]
+     "trio_g": 43.0,
+     "trio_times": [
+      "23:14"
+     ],
+     "diff": 0.0,
+     "recon": "ok",
+     "flags": []
     }
    ],
    "totals": {
@@ -4312,7 +4314,7 @@
    },
    "totals_approx": false,
    "incomplete_rows": 0,
-   "trio_total": 236.0,
+   "trio_total": 294.0,
    "trio_test_g": 1.0,
    "trio_entries": [
     {
@@ -4374,13 +4376,25 @@
      "grams": 15.0,
      "note": "",
      "matched": true
+    },
+    {
+     "time": "23:02",
+     "grams": 15.0,
+     "note": "",
+     "matched": true
+    },
+    {
+     "time": "23:14",
+     "grams": 43.0,
+     "note": "",
+     "matched": true
     }
    ],
    "trio_unmatched": [],
-   "carb_gap": -97.0,
+   "carb_gap": -39.0,
    "low_treatments": 4,
    "low_treatment_carbs": 64.0,
-   "mismatches": 5
+   "mismatches": 3
   }
  ]
 }
