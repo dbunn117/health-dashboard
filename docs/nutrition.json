@@ -1,6 +1,6 @@
 {
- "generated_pt": "2026-12-31T13:44:45-08:00",
- "log_updated_pt": "2026-12-31T13:44:44-08:00",
+ "generated_pt": "2026-12-31T13:48:51-08:00",
+ "log_updated_pt": "2026-12-31T13:48:51-08:00",
  "trio_synced_pt": "2026-12-31T13:20:59-08:00",
  "targets": {
   "protein_g": [
@@ -4489,7 +4489,7 @@
      "fat": 11.0,
      "approx": false,
      "missing": [],
-     "trio_text": "62 g advised",
+     "trio_text": "62 g advised; bolus 6 U (Trio recommended 8; reduced post-run)",
      "low_treatment": false,
      "not_food": false,
      "notes": "Fried rice label: 140 kcal/3 P/29 C/1 F per 1 cup (126 g frozen); whole 567 g bag = 557 g cooked (630 kcal/13.5 P/130.5 C/4.5 F); 250 g = 45% = 283 kcal/6 P/59 C/2 F; 307 g left over. Beef mix per Dec 30 split. Salad not included (add ~8 g carbs if eaten). Provisional until David confirms.",
