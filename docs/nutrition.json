@@ -1,7 +1,7 @@
 {
- "generated_pt": "2026-12-31T13:48:51-08:00",
+ "generated_pt": "2026-12-31T14:20:50-08:00",
  "log_updated_pt": "2026-12-31T13:48:51-08:00",
- "trio_synced_pt": "2026-12-31T13:20:59-08:00",
+ "trio_synced_pt": "2026-12-31T14:20:50-08:00",
  "targets": {
   "protein_g": [
    175,
@@ -4493,12 +4493,13 @@
      "low_treatment": false,
      "not_food": false,
      "notes": "Fried rice label: 140 kcal/3 P/29 C/1 F per 1 cup (126 g frozen); whole 567 g bag = 557 g cooked (630 kcal/13.5 P/130.5 C/4.5 F); 250 g = 45% = 283 kcal/6 P/59 C/2 F; 307 g left over. Beef mix per Dec 30 split. Salad not included (add ~8 g carbs if eaten). Provisional until David confirms.",
-     "trio_g": null,
-     "trio_times": [],
-     "recon": "not_in_trio",
-     "flags": [
-      "No Trio carb entry"
-     ]
+     "trio_g": 62.0,
+     "trio_times": [
+      "13:46"
+     ],
+     "diff": -1.0,
+     "recon": "ok",
+     "flags": []
     }
    ],
    "totals": {
@@ -4509,7 +4510,7 @@
    },
    "totals_approx": false,
    "incomplete_rows": 0,
-   "trio_total": 65.0,
+   "trio_total": 127.0,
    "trio_test_g": 0,
    "trio_entries": [
     {
@@ -4523,13 +4524,19 @@
      "grams": 15.0,
      "note": "",
      "matched": true
+    },
+    {
+     "time": "13:46",
+     "grams": 62.0,
+     "note": "",
+     "matched": true
     }
    ],
    "trio_unmatched": [],
-   "carb_gap": -64.0,
+   "carb_gap": -2.0,
    "low_treatments": 1,
    "low_treatment_carbs": 16.0,
-   "mismatches": 2
+   "mismatches": 1
   }
  ]
 }
