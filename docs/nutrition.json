@@ -1,5 +1,5 @@
 {
- "generated_pt": "2026-12-30T22:48:33-08:00",
+ "generated_pt": "2026-12-30T22:52:16-08:00",
  "log_updated_pt": "2026-12-30T22:48:33-08:00",
  "trio_synced_pt": "2026-12-30T22:20:26-08:00",
  "targets": {
@@ -8,14 +8,38 @@
    195
   ],
   "kcal_training": [
-   2800,
-   3100
+   2650,
+   2800
   ],
   "kcal_rest": [
-   2600,
-   3000
+   2350,
+   2550
   ],
-  "note": "Current targets. Protein 175-195 g/day; calories 2,800-3,100 on training days, 2,600-3,000 on rest days."
+  "protein_training": [
+   175,
+   195
+  ],
+  "protein_rest": [
+   175,
+   195
+  ],
+  "carbs_training": [
+   275,
+   325
+  ],
+  "carbs_rest": [
+   210,
+   260
+  ],
+  "fat_training": [
+   70,
+   85
+  ],
+  "fat_rest": [
+   70,
+   85
+  ],
+  "note": "Cut toward ~12% body fat, set Dec 30, 2026"
  },
  "days": [
   {
@@ -24,8 +48,20 @@
    "logged": true,
    "day_type": "training",
    "kcal_target": [
-    2800,
-    3100
+    2650,
+    2800
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    275,
+    325
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [
     {
@@ -88,8 +124,20 @@
    "logged": true,
    "day_type": "rest",
    "kcal_target": [
-    2600,
-    3000
+    2350,
+    2550
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    210,
+    260
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [
     {
@@ -260,8 +308,20 @@
    "logged": true,
    "day_type": "rest",
    "kcal_target": [
-    2600,
-    3000
+    2350,
+    2550
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    210,
+    260
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [
     {
@@ -450,8 +510,20 @@
    "logged": true,
    "day_type": "training",
    "kcal_target": [
-    2800,
-    3100
+    2650,
+    2800
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    275,
+    325
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [
     {
@@ -604,8 +676,20 @@
    "logged": true,
    "day_type": "training",
    "kcal_target": [
-    2800,
-    3100
+    2650,
+    2800
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    275,
+    325
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [
     {
@@ -693,8 +777,20 @@
    "logged": true,
    "day_type": "unknown",
    "kcal_target": [
-    2800,
-    3100
+    2350,
+    2550
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    210,
+    260
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [
     {
@@ -764,8 +860,20 @@
    "logged": true,
    "day_type": "unknown",
    "kcal_target": [
-    2800,
-    3100
+    2350,
+    2550
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    210,
+    260
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [
     {
@@ -954,8 +1062,20 @@
    "logged": true,
    "day_type": "unknown",
    "kcal_target": [
-    2800,
-    3100
+    2350,
+    2550
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    210,
+    260
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [
     {
@@ -1126,8 +1246,20 @@
    "logged": true,
    "day_type": "unknown",
    "kcal_target": [
-    2800,
-    3100
+    2350,
+    2550
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    210,
+    260
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [
     {
@@ -1334,8 +1466,20 @@
    "logged": true,
    "day_type": "unknown",
    "kcal_target": [
-    2800,
-    3100
+    2350,
+    2550
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    210,
+    260
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [
     {
@@ -1560,8 +1704,20 @@
    "logged": true,
    "day_type": "unknown",
    "kcal_target": [
-    2800,
-    3100
+    2350,
+    2550
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    210,
+    260
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [
     {
@@ -1732,8 +1888,20 @@
    "logged": true,
    "day_type": "unknown",
    "kcal_target": [
-    2800,
-    3100
+    2350,
+    2550
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    210,
+    260
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [
     {
@@ -1958,8 +2126,20 @@
    "logged": true,
    "day_type": "unknown",
    "kcal_target": [
-    2800,
-    3100
+    2350,
+    2550
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    210,
+    260
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [
     {
@@ -2166,8 +2346,20 @@
    "logged": true,
    "day_type": "unknown",
    "kcal_target": [
-    2800,
-    3100
+    2350,
+    2550
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    210,
+    260
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [
     {
@@ -2428,8 +2620,20 @@
    "logged": true,
    "day_type": "unknown",
    "kcal_target": [
-    2800,
-    3100
+    2350,
+    2550
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    210,
+    260
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [
     {
@@ -2672,8 +2876,20 @@
    "logged": true,
    "day_type": "unknown",
    "kcal_target": [
-    2800,
-    3100
+    2350,
+    2550
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    210,
+    260
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [
     {
@@ -3006,8 +3222,20 @@
    "logged": true,
    "day_type": "unknown",
    "kcal_target": [
-    2800,
-    3100
+    2350,
+    2550
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    210,
+    260
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [
     {
@@ -3142,8 +3370,20 @@
    "logged": true,
    "day_type": "unknown",
    "kcal_target": [
-    2800,
-    3100
+    2350,
+    2550
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    210,
+    260
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [
     {
@@ -3386,8 +3626,20 @@
    "logged": true,
    "day_type": "training",
    "kcal_target": [
-    2800,
-    3100
+    2650,
+    2800
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    275,
+    325
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [
     {
@@ -3432,8 +3684,20 @@
    "logged": true,
    "day_type": "unknown",
    "kcal_target": [
-    2800,
-    3100
+    2350,
+    2550
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    210,
+    260
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [
     {
@@ -3496,8 +3760,20 @@
    "logged": true,
    "day_type": "unknown",
    "kcal_target": [
-    2800,
-    3100
+    2350,
+    2550
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    210,
+    260
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [
     {
@@ -3542,8 +3818,20 @@
    "logged": false,
    "day_type": "unknown",
    "kcal_target": [
-    2800,
-    3100
+    2350,
+    2550
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    210,
+    260
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [],
    "totals": {
@@ -3593,8 +3881,20 @@
    "logged": false,
    "day_type": "unknown",
    "kcal_target": [
-    2800,
-    3100
+    2350,
+    2550
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    210,
+    260
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [],
    "totals": {
@@ -3732,8 +4032,20 @@
    "logged": true,
    "day_type": "training",
    "kcal_target": [
-    2800,
-    3100
+    2650,
+    2800
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    275,
+    325
+   ],
+   "fat_target": [
+    70,
+    85
    ],
    "meals": [
     {

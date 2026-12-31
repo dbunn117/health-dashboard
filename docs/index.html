@@ -254,6 +254,12 @@ tr.nut-bad td { background: #fff6e0; }
 tr.nut-total td { font-weight: 600; border-top: 1px solid var(--hair); }
 tr.nut-sel td { background: var(--accent-wash); }
 @media (max-width: 760px) { .nut-macros { grid-template-columns: repeat(2, minmax(0, 1fr)); } .nut-tbl { font-size: 12px; } .nut-tbl td, .nut-tbl th { padding: 7px 6px; } }
+@media (min-width: 821px) { .nut-bars { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; } }
+.nut-low-note { font-size: 12px; color: var(--ink-2); margin-top: 3px; }
+.nut-h { font-weight: 600; }
+.nut-h.good { color: var(--s-good-ink); } .nut-h.warn { color: var(--s-warn-ink); } .nut-h.target { color: var(--s-target-ink); }
+.nut-h-t { font-size: 11px; color: var(--muted); font-weight: 400; }
+.nut-h-mobile { margin-top: 6px; }
 /* nutrition on phones: tables become stacked cards so nothing is cut off */
 .nut-cards { display: none; }
 @media (max-width: 760px) {
@@ -1622,7 +1628,23 @@ const NUT_RECON = {
 const fg = v => v == null ? '—' : (Math.round(v * 10) / 10).toLocaleString(undefined, { maximumFractionDigits: 1 });
 const signedNut = v => v == null ? '—' : (v > 0 ? '+' : v < 0 ? '−' : '±') + fg(Math.abs(v));
 
-function nutBar(label, value, target, unit) {
+function nutStatus(value, target) {
+  if (value == null || !target) return null;
+  return value < target[0] ? 'warn' : value <= target[1] ? 'good' : 'target';
+}
+const nutRange = t => t ? t[0].toLocaleString() + '–' + t[1].toLocaleString() : '—';
+function nutDayTargets(d, T) {
+  const s = d && d.day_type === 'training' ? 'training' : 'rest';
+  return {
+    kcal: (d && d.kcal_target) || T['kcal_' + s],
+    protein: (d && d.protein_target) || T['protein_' + s] || T.protein_g,
+    carbs: (d && d.carbs_target) || T['carbs_' + s],
+    fat: (d && d.fat_target) || T['fat_' + s],
+  };
+}
+
+function nutBar(label, value, target, unit, note) {
+  if (!target) return null;
   const [lo, hi] = target;
   const scale = Math.max(hi * 1.15, (value || 0) * 1.05, 1);
   const pct = v => Math.max(0, Math.min(100, v / scale * 100)) + '%';
@@ -1637,7 +1659,8 @@ function nutBar(label, value, target, unit) {
     h('div', { class: 'nut-track', role: 'img', 'aria-label': label + ' ' + fg(value) + ' ' + unit + ', target ' + lo + ' to ' + hi },
       h('div', { class: 'nut-band', style: 'left:' + pct(lo) + ';width:calc(' + pct(hi) + ' - ' + pct(lo) + ')' }),
       h('div', { class: 'nut-fill ' + cls, style: 'width:' + pct(value || 0) })),
-    h('div', { class: 'nut-scale' }, h('span', null, '0'), h('span', { class: 'nut-tgt' }, 'Target ' + lo.toLocaleString() + '–' + hi.toLocaleString() + ' ' + unit)));
+    h('div', { class: 'nut-scale' }, h('span', null, '0'), h('span', { class: 'nut-tgt' }, 'Target ' + lo.toLocaleString() + '–' + hi.toLocaleString() + ' ' + unit)),
+    note ? h('div', { class: 'nut-low-note' }, note) : null);
 }
 
 const nutName = m => {
@@ -1652,6 +1675,13 @@ function nutCard(cls, time, name, tags, vals, extra) {
     vals ? h('div', { class: 'nut-vals' + (vals.length === 4 ? ' four' : '') }, ...vals.map(([k, v]) => h('div', null, h('span', null, k), h('b', null, v)))) : null,
     extra || null);
 }
+function nutHistCell(rec, key, T) {
+  if (!rec || !rec.logged) return h('td', { class: 'num' }, '—');
+  const v = rec.totals[key], t = nutDayTargets(rec, T)[key];
+  const st = nutStatus(v, t);
+  return h('td', { class: 'num' }, h('div', { class: 'nut-h ' + (st || '') }, fg(v)), t ? h('div', { class: 'nut-h-t' }, nutRange(t)) : null);
+}
+
 function viewNutrition(root) {
   root.append(h('div', { class: 'empty' }, h('p', null, 'Loading nutrition log…')));
   loadNutrition().then(N => {
@@ -1675,16 +1705,18 @@ function renderNutrition(root, N) {
   const sel = h('select', { class: 'select', 'aria-label': 'Day', onchange: e => { nutState.day = e.target.value; render(); } },
     ...[...selDays].reverse().map(d => h('option', { value: d.date, selected: d.date === nutState.day }, WD[dow(d.date)] + ' ' + fmtD(d.date) + (d.logged ? '' : ' (not logged)'))));
 
-  const typeTxt = D0.day_type === 'rest' ? 'Rest day' : D0.day_type === 'training' ? 'Training day' : 'Day type not set (training-day calorie target shown)';
+  const typeTxt = D0.day_type === 'rest' ? 'Rest day' : D0.day_type === 'training' ? 'Training day' : 'Day type not set (rest-day targets shown)';
   const tot = D0.totals || {};
-  const kTarget = D0.kcal_target || T.kcal_training;
+  const TG = nutDayTargets(D0, T);
+  const lowCarbNote = D0.logged ? 'Includes ' + fg(D0.low_treatment_carbs || 0) + ' g from low treatments' + (D0.low_treatments ? ' (' + plural(D0.low_treatments, 'treatment') + '); other carbs ' + fg((tot.carbs || 0) - (D0.low_treatment_carbs || 0)) + ' g' : '') : null;
 
   // totals
   const totalsCard = card(fmtDY(D0.date) + ' totals', (D0.label ? D0.label + ' · ' : '') + typeTxt + '. Totals are summed from the logged rows.', null,
-    D0.logged ? h('div', { class: 'nut-bars' }, nutBar('Calories', tot.kcal, kTarget, 'kcal'), nutBar('Protein', tot.protein, T.protein_g, 'g'))
+    D0.logged ? h('div', { class: 'nut-bars' }, nutBar('Calories', tot.kcal, TG.kcal, 'kcal'), nutBar('Protein', tot.protein, TG.protein, 'g'),
+      nutBar('Carbs', tot.carbs, TG.carbs, 'g', lowCarbNote), nutBar('Fat', tot.fat, TG.fat, 'g'))
       : h('div', { class: 'empty' }, h('p', null, 'Nothing logged for this day.')),
     h('div', { class: 'nut-macros' },
-      h('div', null, h('span', null, 'Carbs'), h('b', null, fg(tot.carbs), h('small', null, ' g'))),
+      h('div', null, h('span', null, 'Carbs'), h('b', null, fg(tot.carbs), h('small', null, ' g')), D0.logged ? h('em', null, 'incl. ' + fg(D0.low_treatment_carbs || 0) + ' g from low treatments') : null),
       h('div', null, h('span', null, 'Fat'), h('b', null, fg(tot.fat), h('small', null, ' g'))),
       h('div', null, h('span', null, 'Trio carbs'), h('b', null, fg(D0.trio_total), h('small', null, ' g'))),
       h('div', null, h('span', null, 'Low treatments'), h('b', null, String(D0.low_treatments || 0)), h('em', null, D0.low_treatments ? fg(D0.low_treatment_carbs) + ' g carbs' : ''))),
@@ -1738,15 +1770,16 @@ function renderNutrition(root, N) {
   const hist = [];
   for (let i = 13; i >= 0; i--) { const d = addDays(end, -i); hist.push({ date: d, rec: days.find(x => x.date === d) || null }); }
   const kcalHost = h('div', { class: 'chart' }), protHost = h('div', { class: 'chart' });
+  const carbHistHost = h('div', { class: 'chart' }), fatHistHost = h('div', { class: 'chart' });
   const histTbl = h('table', { class: 'nut-tbl' },
     h('thead', null, h('tr', null, h('th', null, 'Day'), h('th', null, 'Type'), h('th', { class: 'num' }, 'kcal'), h('th', { class: 'num' }, 'Protein g'), h('th', { class: 'num' }, 'Carbs g'), h('th', { class: 'num' }, 'Fat g'), h('th', { class: 'num' }, 'Trio carbs g'), h('th', { class: 'num' }, 'Lows treated'))),
     h('tbody', null, ...[...hist].reverse().map(({ date, rec }) => h('tr', { class: date === nutState.day ? 'nut-sel' : null, onclick: rec ? () => { nutState.day = date; render(); } : null, style: rec ? 'cursor:pointer' : null },
       h('td', null, WD[dow(date)] + ' ' + fmtD(date)),
       h('td', null, rec && rec.logged ? (rec.day_type === 'unknown' ? '—' : rec.day_type === 'rest' ? 'Rest' : 'Training') : 'Not logged'),
-      h('td', { class: 'num' }, rec && rec.logged ? fg(rec.totals.kcal) : '—'),
-      h('td', { class: 'num' }, rec && rec.logged ? fg(rec.totals.protein) : '—'),
-      h('td', { class: 'num' }, rec && rec.logged ? fg(rec.totals.carbs) : '—'),
-      h('td', { class: 'num' }, rec && rec.logged ? fg(rec.totals.fat) : '—'),
+      nutHistCell(rec, 'kcal', T),
+      nutHistCell(rec, 'protein', T),
+      nutHistCell(rec, 'carbs', T),
+      nutHistCell(rec, 'fat', T),
       h('td', { class: 'num' }, rec ? fg(rec.trio_total) : '—'),
       h('td', { class: 'num' }, rec && rec.logged ? String(rec.low_treatments || 0) : '—')))));
 
@@ -1771,12 +1804,17 @@ function renderNutrition(root, N) {
           m.notes ? h('details', { class: 'ex' }, h('summary', null, 'Notes'), h('div', null, m.notes)) : null)),
           D0.logged ? nutCard('total', '', 'Day total', [], [['kcal', fg(tot.kcal)], ['Protein', fg(tot.protein)], ['Carbs', fg(tot.carbs)], ['Fat', fg(tot.fat)], ['Trio carbs', fg(D0.trio_total)]]) : null))),
     h('div', { class: 'grid g-2', style: 'margin-top:16px' },
-      card('Calories, last 14 days', 'Shaded band: training-day target ' + T.kcal_training.join('–') + ' kcal (rest days ' + T.kcal_rest.join('–') + ').', null, kcalHost),
-      card('Protein, last 14 days', 'Shaded band: target ' + T.protein_g.join('–') + ' g.', null, protHost)),
-    h('div', { style: 'margin-top:16px' }, card('Daily history', 'Tap a day to open it above.', null, h('div', { class: 'tbl-wrap nut-desk' }, histTbl),
+      card('Calories, last 14 days', 'Shaded band: ' + (D0.day_type === 'training' ? 'training-day' : 'rest-day') + ' target ' + nutRange(TG.kcal) + ' kcal (for the selected day). Training ' + nutRange(T.kcal_training) + ' kcal; rest ' + nutRange(T.kcal_rest) + ' kcal.', null, kcalHost),
+      card('Protein, last 14 days', 'Shaded band: target ' + nutRange(TG.protein) + ' g.', null, protHost)),
+    h('div', { class: 'grid g-2', style: 'margin-top:16px' },
+      card('Carbs, last 14 days', 'Training ' + nutRange(T.carbs_training) + ' g; rest ' + nutRange(T.carbs_rest) + ' g. Includes low treatments. Shaded band: selected day’s target.', null, carbHistHost),
+      card('Fat, last 14 days', 'Shaded band: target ' + nutRange(TG.fat) + ' g.', null, fatHistHost)),
+    h('div', { style: 'margin-top:16px' }, card('Daily history', 'Small numbers are that day’s targets. Green: in range; amber: under; blue: over. Tap a day to open it above.', null, h('div', { class: 'tbl-wrap nut-desk' }, histTbl),
       h('div', { class: 'nut-cards' }, ...[...hist].reverse().map(({ date, rec }) => {
+        const ht = nutDayTargets(rec, T);
         const c = nutCard(date === nutState.day ? 'total' : '', '', WD[dow(date)] + ' ' + fmtD(date) + ' · ' + (rec && rec.logged ? (rec.day_type === 'unknown' ? 'type not set' : rec.day_type === 'rest' ? 'Rest' : 'Training') : 'Not logged'), [],
-          [['kcal', rec && rec.logged ? fg(rec.totals.kcal) : '—'], ['Protein', rec && rec.logged ? fg(rec.totals.protein) : '—'], ['Carbs', rec && rec.logged ? fg(rec.totals.carbs) : '—'], ['Fat', rec && rec.logged ? fg(rec.totals.fat) : '—'], ['Trio carbs', rec ? fg(rec.trio_total) : '—']]);
+          [['kcal', rec && rec.logged ? fg(rec.totals.kcal) : '—'], ['Protein', rec && rec.logged ? fg(rec.totals.protein) : '—'], ['Carbs', rec && rec.logged ? fg(rec.totals.carbs) : '—'], ['Fat', rec && rec.logged ? fg(rec.totals.fat) : '—'], ['Trio carbs', rec ? fg(rec.trio_total) : '—']],
+          rec && rec.logged ? h('div', { class: 'nut-h-t nut-h-mobile' }, 'Targets: ' + nutRange(ht.kcal) + ' kcal · P ' + nutRange(ht.protein) + ' g · C ' + nutRange(ht.carbs) + ' g · F ' + nutRange(ht.fat) + ' g' + (rec.low_treatment_carbs ? ' · carbs incl. ' + fg(rec.low_treatment_carbs) + ' g low treatments' : '')) : null);
         if (rec) { c.style.cursor = 'pointer'; c.addEventListener('click', () => { nutState.day = date; render(); }); }
         return c;
       })))),
@@ -1786,16 +1824,21 @@ function renderNutrition(root, N) {
     const mk = (key, band, color) => hist.map(({ date, rec }) => {
       const v = rec && rec.logged ? rec.totals[key] : null;
       return { label: fmtD(date), value: v, color: date === nutState.day ? 'var(--accent)' : color,
-        tip: { head: WD[dow(date)] + ' ' + fmtDY(date), rows: [{ label: key === 'kcal' ? 'Calories' : 'Protein', value: v == null ? 'Not logged' : fg(v) + (key === 'kcal' ? ' kcal' : ' g'), color }] } };
+        tip: { head: WD[dow(date)] + ' ' + fmtDY(date), rows: [{ label: { kcal: 'Calories', protein: 'Protein', carbs: 'Carbs', fat: 'Fat' }[key], value: v == null ? 'Not logged' : fg(v) + (key === 'kcal' ? ' kcal' : ' g'), color },
+          { label: 'Target', value: nutRange(nutDayTargets(rec, T)[key]) + (key === 'kcal' ? ' kcal' : ' g') },
+          ...(key === 'carbs' && v != null && rec.low_treatment_carbs ? [{ label: 'Low treatments', value: fg(rec.low_treatment_carbs) + ' g' }] : [])] } };
     });
-    columns(kcalHost, { items: mk('kcal', T.kcal_training, 'var(--c1)'), height: 220, band: T.kcal_training, yMax: Math.max(T.kcal_training[1] * 1.15, ...hist.map(x => ((x.rec && x.rec.logged && x.rec.totals.kcal) || 0) * 1.1)) });
+    columns(kcalHost, { items: mk('kcal', T.kcal_training, 'var(--c1)'), height: 220, band: TG.kcal, yMax: Math.max(T.kcal_training[1] * 1.15, ...hist.map(x => ((x.rec && x.rec.logged && x.rec.totals.kcal) || 0) * 1.1)) });
     columns(protHost, { items: mk('protein', T.protein_g, 'var(--c3)'), height: 220, band: T.protein_g, yMax: Math.max(T.protein_g[1] * 1.25, ...hist.map(x => ((x.rec && x.rec.logged && x.rec.totals.protein) || 0) * 1.1)), fmt: v => v + 'g' });
+    const macroMax = key => Math.max(T[key + '_training'][1] * 1.25, ...hist.map(x => ((x.rec && x.rec.logged && x.rec.totals[key]) || 0) * 1.1));
+    columns(carbHistHost, { items: mk('carbs', TG.carbs, 'var(--c2)'), height: 220, band: TG.carbs, yMax: macroMax('carbs'), fmt: v => v + 'g' });
+    columns(fatHistHost, { items: mk('fat', TG.fat, 'var(--c4)'), height: 220, band: TG.fat, yMax: macroMax('fat'), fmt: v => v + 'g' });
   });
 }
 setInterval(() => {
   if (state.view !== 'nutrition' || document.hidden) return;
-  const before = nutState.data && JSON.stringify(nutState.data.days);
-  loadNutrition(true).then(N => { if (state.view === 'nutrition' && JSON.stringify(N.days) !== before) render(); }).catch(() => {});
+  const before = nutState.data && JSON.stringify([nutState.data.days, nutState.data.targets]);
+  loadNutrition(true).then(N => { if (state.view === 'nutrition' && JSON.stringify([N.days, N.targets]) !== before) render(); }).catch(() => {});
 }, 60000);
 
 /* ---------- shell ---------- */
