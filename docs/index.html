@@ -800,6 +800,7 @@ const VIEWS = [
   { id: 'training', name: 'Training & Body', icon: 'training', ranged: true },
   { id: 'sleep', name: 'Sleep & Recovery', icon: 'sleep', ranged: true },
   { id: 'patterns', name: 'Patterns', icon: 'patterns', ranged: true },
+  { id: 'trio', name: 'Trio', icon: 'glucose', ranged: false },
   { id: 'labs', name: 'Labs', icon: 'labs', ranged: false },
 ];
 
@@ -1441,6 +1442,112 @@ function viewLabs(root) {
   });
 }
 
+/* ---------- Trio ---------- */
+const TRIO = D.trio || null;
+const trioState = { day: null };
+const fmtMin = m => { const hh = Math.floor(m / 60), mm = m % 60, ap = hh < 12 ? 'AM' : 'PM'; return (hh % 12 || 12) + ':' + String(mm).padStart(2, '0') + ' ' + ap; };
+const TRIO_SRC = { nightscout: 'Nightscout', apple_health: 'Apple Health', 'apple_health+nightscout': 'Apple Health + Nightscout', 'nightscout+apple_health': 'Apple Health + Nightscout' };
+const KIND = { meal: ['Meal bolus', 'var(--c2)'], smb: ['SMB', 'var(--c4)'], basal: ['Basal', 'var(--c1)'] };
+
+function trioTrace(host, day) {
+  const fr = frame(host, 300, { l: 40, r: 44, t: 24, b: 26 });
+  const a = cgm(day);
+  const g = [];
+  if (a) for (let i = 0; i < 288; i++) g.push(a[i] || null);
+  const loop = (TRIO.loop || []).filter(p => p[0] === day);
+  const ins = (TRIO.insulin || []).filter(p => p[0] === day);
+  const carbs = (TRIO.carbs || []).filter(p => p[0] === day);
+  const tts = (TRIO.temp_targets || []).filter(p => p[0] === day);
+  const x = m => fr.x0 + m / 1440 * (fr.x1 - fr.x0);
+  const gmax = Math.max(250, ...g.filter(v => v != null)) * 1.08;
+  const y = lin(40, gmax, fr.y0, fr.y1);
+  const rmax = Math.max(4, ...loop.map(p => Math.max(p[2] || 0, p[3] || 0))) * 1.15;
+  const yr = lin(0, rmax, fr.y0, fr.y1);
+  s('rect', { x: fr.x0, width: fr.x1 - fr.x0, y: y(180), height: y(70) - y(180), fill: 'var(--g-in-wash)' }, fr.svg);
+  yAxis(fr, y, [70, 120, 180, 250, 300].filter(v => v < gmax), f0);
+  [70, 180].forEach(v => s('line', { x1: fr.x0, x2: fr.x1, y1: y(v), y2: y(v), class: 'refline' }, fr.svg));
+  niceTicks(0, rmax, 4).forEach(t => { const tx = s('text', { x: fr.x1 + 8, y: yr(t) + 3.5, class: 'lbl' }, fr.svg); tx.textContent = f0(t); });
+  tts.forEach(t => { const x0 = x(t[1]), x1 = x(Math.min(1440, t[1] + (t[2] || 0))); s('rect', { x: x0, width: Math.max(1, x1 - x0), y: fr.y1, height: fr.y0 - fr.y1, fill: 'var(--c3)', opacity: 0.08 }, fr.svg); });
+  let d = '', pen = false;
+  g.forEach((v, i) => { if (v == null) { pen = false; return; } d += (pen ? 'L' : 'M') + x(i * 5).toFixed(1) + ',' + y(v).toFixed(1); pen = true; });
+  if (d) s('path', { d, fill: 'none', stroke: '#2b2722', 'stroke-width': 2, 'stroke-linejoin': 'round' }, fr.svg);
+  const drawLoop = (idx, color, dash) => {
+    let dd = '', prev = null;
+    loop.forEach(p => { const v = p[idx]; if (v == null) { prev = null; return; } const gap = prev != null && p[1] - prev > 20; dd += (prev == null || gap ? 'M' : 'L') + x(p[1]).toFixed(1) + ',' + yr(v).toFixed(1); prev = p[1]; });
+    if (dd) s('path', { d: dd, fill: 'none', stroke: color, 'stroke-width': 1.6, 'stroke-dasharray': dash || null, opacity: 0.9 }, fr.svg);
+  };
+  drawLoop(2, 'var(--c2)');
+  drawLoop(3, 'var(--c3)', '4 3');
+  ins.filter(p => p[2] === 'basal' && p[3] > 0).forEach(p => { const hgt = Math.min(26, p[3] * 60); s('rect', { x: x(p[1]), y: fr.y0 - hgt, width: 2, fill: 'var(--c1)', opacity: 0.55 }, fr.svg); });
+  ins.filter(p => p[2] !== 'basal').forEach(p => {
+    const cx = x(p[1]);
+    if (p[2] === 'meal') { s('path', { d: 'M' + cx + ',' + (fr.y0 - 12) + 'l6,10h-12Z', fill: KIND.meal[1] }, fr.svg); const t = s('text', { x: cx, y: fr.y0 - 15, 'text-anchor': 'middle', class: 'lbl-t' }, fr.svg); t.textContent = f1(p[3]); }
+    else s('circle', { cx, cy: fr.y0 - 4, r: 2.2, fill: KIND.smb[1] }, fr.svg);
+  });
+  carbs.forEach(p => { const cx = x(p[1]); s('circle', { cx, cy: fr.y1 - 12, r: 4, fill: 'var(--c3)', stroke: 'var(--surface)', 'stroke-width': 1.5 }, fr.svg); const t = s('text', { x: cx, y: fr.y1 - 1, 'text-anchor': 'middle', class: 'lbl-t' }, fr.svg); t.textContent = p[2] + 'g'; });
+  s('line', { x1: fr.x0, x2: fr.x1, y1: fr.y0, y2: fr.y0, class: 'baseline' }, fr.svg);
+  xLabels(fr, [0, 180, 360, 540, 720, 900, 1080, 1260, 1440].map(m => ({ x: x(m), label: fmtHour(Math.floor(m / 60) % 24) })), 1);
+  const cross = s('line', { y1: fr.y1, y2: fr.y0, class: 'cross', visibility: 'hidden' }, fr.svg);
+  const hit = s('rect', { x: fr.x0, y: fr.y1, width: fr.x1 - fr.x0, height: fr.y0 - fr.y1, class: 'hit' }, fr.svg);
+  hit.addEventListener('pointermove', evt => {
+    const rc = fr.svg.getBoundingClientRect(); const px = (evt.clientX - rc.left) * fr.w / rc.width;
+    const m = Math.max(0, Math.min(1439, Math.round((px - fr.x0) / (fr.x1 - fr.x0) * 1440)));
+    cross.setAttribute('x1', x(m)); cross.setAttribute('x2', x(m)); cross.setAttribute('visibility', 'visible');
+    const gi = Math.round(m / 5); const gv = g.length ? (g[gi] ?? g[gi - 1] ?? g[gi + 1]) : null;
+    let lp = null; loop.forEach(p => { if (!lp || Math.abs(p[1] - m) < Math.abs(lp[1] - m)) lp = p; });
+    if (lp && Math.abs(lp[1] - m) > 15) lp = null;
+    const rows = [{ label: 'Glucose', value: gv ? gv + ' mg/dL' : '—' }];
+    if (loop.length) { rows.push({ label: 'IOB', value: lp && lp[2] != null ? f1(lp[2]) + ' U' : '—', color: 'var(--c2)' }); rows.push({ label: 'COB', value: lp && lp[3] != null ? f0(lp[3]) + ' g' : '—', color: 'var(--c3)' }); }
+    ins.filter(p => Math.abs(p[1] - m) <= 7 && p[2] !== 'basal').forEach(p => rows.push({ label: KIND[p[2]][0], value: f1(p[3]) + ' U at ' + fmtMin(p[1]), color: KIND[p[2]][1] }));
+    carbs.filter(p => Math.abs(p[1] - m) <= 10).forEach(p => rows.push({ label: 'Carbs', value: p[2] + ' g at ' + fmtMin(p[1]), color: 'var(--c3)' }));
+    showTip(evt, fmtD(day) + ', ' + fmtMin(m) + ' PT', rows);
+  });
+  hit.addEventListener('pointerleave', () => { cross.setAttribute('visibility', 'hidden'); hideTip(); });
+  return { hasLoop: loop.length > 0, hasGlucose: g.some(v => v != null) };
+}
+
+function viewTrio(root) {
+  if (!TRIO) { root.append(h('div', { class: 'empty' }, h('p', null, 'Trio data has not synced yet.'))); return; }
+  const days = TRIO.days;
+  const full = days.filter(d => d[4] != null && !d[8]);
+  const avg = k => full.length ? full.reduce((a, d) => a + (d[k] || 0), 0) / full.length : null;
+  const legend = (items) => h('div', { class: 'legend' }, ...items.map(([c, l]) => h('span', null, h('i', { class: 'sw', style: 'background:' + c }), l)));
+  const insHost = h('div', { class: 'chart' }), carbHost = h('div', { class: 'chart' });
+  root.append(h('div', { class: 'grid g-2' },
+    card('Trio insulin per day', 'Meal bolus, SMB and basal from Trio, since ' + fmtDY(TRIO.start) + (full.length ? ' · full days average ' + f1(avg(4)) + ' U (' + f1(avg(1)) + ' meal, ' + f1(avg(2)) + ' SMB, ' + f1(avg(3)) + ' basal)' : ''), null, insHost,
+      legend([['var(--c2)', 'Meal bolus'], ['var(--c4)', 'SMB'], ['var(--c1)', 'Basal']])),
+    card('Trio carbs per day', 'Carbs entered in Trio, since ' + fmtDY(TRIO.start) + (full.length ? ' · full days average ' + f0(avg(5)) + ' g' : ''), null, carbHost)));
+
+  const tbl = h('table', null,
+    h('thead', null, h('tr', null, h('th', null, 'Day'), h('th', { class: 'num' }, 'CGM readings'), h('th', { class: 'num' }, 'Meal bolus U'), h('th', { class: 'num' }, 'SMB U'), h('th', { class: 'num' }, 'Basal U'), h('th', { class: 'num' }, 'Total U'), h('th', { class: 'num' }, 'Carbs g'), h('th', null, 'Trio source'), h('th', null, 'Note'))),
+    h('tbody', null, ...days.map(d => {
+      const dd = DAY.get(d[0]);
+      return h('tr', null, h('td', null, WD[dow(d[0])] + ' ' + fmtD(d[0])), h('td', { class: 'num' }, dd ? String(dd.n) : '—'),
+        h('td', { class: 'num' }, d[1] == null ? '—' : f1(d[1])), h('td', { class: 'num' }, d[2] == null ? '—' : f1(d[2])), h('td', { class: 'num' }, d[3] == null ? '—' : f1(d[3])),
+        h('td', { class: 'num' }, d[4] == null ? '—' : f1(d[4])), h('td', { class: 'num' }, d[5] == null ? '—' : f0(d[5])),
+        h('td', null, d[6] ? (TRIO_SRC[d[6]] || d[6]) : '—'), h('td', null, d[8] || ''));
+    })));
+  root.append(h('div', { style: 'margin-top:16px' }, card('Daily Trio record', 'Each day is 12:00 AM – 11:59 PM PT. Basal is what the temp basals delivered. Days without Trio records are listed so gaps are visible.', null, h('div', { class: 'tbl-wrap' }, tbl))));
+
+  const traceDays = days.map(d => d[0]);
+  if (!trioState.day || !traceDays.includes(trioState.day)) trioState.day = traceDays[traceDays.length - 1];
+  const sel = h('select', { class: 'select', 'aria-label': 'Day', onchange: e => { trioState.day = e.target.value; render(); } },
+    ...traceDays.map(d => h('option', { value: d, selected: d === trioState.day }, WD[dow(d)] + ' ' + fmtDY(d))));
+  const traceHost = h('div', { class: 'chart' });
+  const traceCard = card('Glucose with insulin, carbs, IOB and COB', 'Glucose trace with meal boluses (triangles), SMBs (dots), basal (bars at the bottom) and carbs (top). IOB and COB come from Trio loop status, available from Dec 29 12:19 PM PT. Shaded bands are temporary targets.', sel, traceHost,
+    legend([['#2b2722', 'Glucose'], ['var(--c2)', 'IOB (U) / meal bolus'], ['var(--c4)', 'SMB'], ['var(--c1)', 'Basal'], ['var(--c3)', 'COB (g) / carbs']]));
+  root.append(h('div', { style: 'margin-top:16px' }, traceCard));
+
+  requestAnimationFrame(() => {
+    stacked(insHost, { items: days.map(d => ({ label: fmtD(d[0]), tipHead: fmtDY(d[0]) + (d[8] ? ' · ' + d[8] : ''), values: [d[1] || 0, d[2] || 0, d[3] || 0],
+      tipRows: d[4] == null ? [{ label: 'No Trio insulin recorded', value: '' }] : [{ label: 'Meal bolus', value: f1(d[1]) + ' U', color: 'var(--c2)' }, { label: 'SMB', value: f1(d[2]) + ' U', color: 'var(--c4)' }, { label: 'Basal', value: f1(d[3]) + ' U', color: 'var(--c1)' }, { label: 'Total', value: f1(d[4]) + ' U' }] })),
+      series: [{ name: 'Meal bolus (U)', color: 'var(--c2)' }, { name: 'SMB (U)', color: 'var(--c4)' }, { name: 'Basal (U)', color: 'var(--c1)' }], height: 220 });
+    columns(carbHost, { items: days.map(d => ({ label: fmtD(d[0]), value: d[5], color: 'var(--c3)', tip: { head: fmtDY(d[0]), rows: [{ label: 'Carbs', value: d[5] == null ? 'No Trio carbs recorded' : f0(d[5]) + ' g', color: 'var(--c3)' }] } })), height: 220, fmt: v => v + 'g' });
+    const res = trioTrace(traceHost, trioState.day);
+    if (!res.hasLoop) traceHost.append(h('p', { class: 'heath-src', style: 'margin-top:6px' }, 'No IOB/COB loop status for this day (Trio loop status is stored from Dec 29 12:19 PM PT).'));
+  });
+}
+
 /* ---------- shell ---------- */
 const nav = document.getElementById('nav'), viewEl = document.getElementById('view');
 function renderNav() {
@@ -1474,6 +1581,7 @@ const SUBS = {
   training: () => 'Body composition, training volume and how training affects glucose',
   sleep: () => 'WHOOP recovery and sleep against your targets',
   patterns: () => 'Find what drives your numbers',
+  trio: () => 'Trio closed loop since Dec 21: insulin split, carbs, and glucose with IOB and COB',
   labs: () => 'Labs, Sutter visit history and what is due',
 };
 function render() {
@@ -1485,7 +1593,7 @@ function render() {
   hideTip();
   const root = h('div');
   viewEl.replaceChildren(root);
-  ({ today: viewToday, glucose: viewGlucose, training: viewTraining, sleep: viewSleep, patterns: viewPatterns, labs: viewLabs })[v.id](root);
+  ({ today: viewToday, glucose: viewGlucose, training: viewTraining, sleep: viewSleep, patterns: viewPatterns, trio: viewTrio, labs: viewLabs })[v.id](root);
 }
 document.getElementById('cmp').addEventListener('change', e => { state.compare = e.target.checked; render(); });
 const hv = (location.hash || '').slice(1);
