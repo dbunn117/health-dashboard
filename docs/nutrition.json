@@ -1,7 +1,7 @@
 {
- "generated_pt": "2026-12-30T23:20:56-08:00",
- "log_updated_pt": "2026-12-30T23:09:00-08:00",
- "trio_synced_pt": "2026-12-30T23:20:56-08:00",
+ "generated_pt": "2026-12-31T08:00:59-08:00",
+ "log_updated_pt": "2026-12-31T08:00:56-08:00",
+ "trio_synced_pt": "2026-12-31T07:56:09-08:00",
  "targets": {
   "protein_g": [
    175,
@@ -4272,10 +4272,10 @@
      "fat": 0.0,
      "approx": false,
      "missing": [],
-     "trio_text": "not entered",
+     "trio_text": "15 g @ 23:02 ✓",
      "low_treatment": true,
      "not_food": false,
-     "notes": "Reported 23:02.",
+     "notes": "Reported 23:02. Entered in Trio, no bolus (reconciled Dec 31).",
      "trio_g": 15.0,
      "trio_times": [
       "23:02"
@@ -4293,10 +4293,10 @@
      "fat": 10.0,
      "approx": false,
      "missing": [],
-     "trio_text": "25 g advised, no bolus",
+     "trio_text": "43 g @ 23:14 ✓",
      "low_treatment": false,
      "not_food": false,
-     "notes": "Advised entering 25 g (≈13 g offset by 1.3 U IOB). Bread per label: 80 kcal/4 P/15 C/2 F per 32 g slice. Apple ~95/0.5/25/0.3 est.; PB ~95/3/3/8 est.",
+     "notes": "David entered the actual 43 g, no bolus (accurate entries, his rule). Bread per label: 80 kcal/4 P/15 C/2 F per 32 g slice. Apple ~95/0.5/25/0.3 est.; PB ~95/3/3/8 est.",
      "trio_g": 43.0,
      "trio_times": [
       "23:14"
