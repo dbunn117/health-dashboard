@@ -1,6 +1,6 @@
 {
- "generated_pt": "2026-12-30T23:07:28-08:00",
- "log_updated_pt": "2026-12-30T23:07:28-08:00",
+ "generated_pt": "2026-12-30T23:09:00-08:00",
+ "log_updated_pt": "2026-12-30T23:09:00-08:00",
  "trio_synced_pt": "2026-12-30T22:20:26-08:00",
  "targets": {
   "protein_g": [
@@ -4285,17 +4285,17 @@
     },
     {
      "time": "23:07",
-     "name": "Bedtime snack (low prevention): Gala apple, 1 slice DKB Good Seed Thin, 1 tbsp Justin's PB",
-     "kcal": 250.0,
-     "protein": 6.0,
-     "carbs": 40.0,
-     "fat": 9.0,
+     "name": "Bedtime snack (low prevention): Gala apple, 1 slice DKB Good Seed Thin-Sliced, 1 tbsp Justin's PB",
+     "kcal": 260.0,
+     "protein": 7.0,
+     "carbs": 43.0,
+     "fat": 10.0,
      "approx": false,
      "missing": [],
      "trio_text": "25 g advised, no bolus",
      "low_treatment": false,
      "not_food": false,
-     "notes": "Advised entering 25 g (≈13 g offset by 1.3 U IOB). Est.: apple ~95/0.5/25/0.3; bread ~70/3/12/1; PB ~95/3/3/8.",
+     "notes": "Advised entering 25 g (≈13 g offset by 1.3 U IOB). Bread per label: 80 kcal/4 P/15 C/2 F per 32 g slice. Apple ~95/0.5/25/0.3 est.; PB ~95/3/3/8 est.",
      "trio_g": null,
      "trio_times": [],
      "recon": "not_in_trio",
@@ -4305,10 +4305,10 @@
     }
    ],
    "totals": {
-    "kcal": 2774.0,
-    "protein": 204.0,
-    "carbs": 330.0,
-    "fat": 81.0
+    "kcal": 2784.0,
+    "protein": 205.0,
+    "carbs": 333.0,
+    "fat": 82.0
    },
    "totals_approx": false,
    "incomplete_rows": 0,
@@ -4377,7 +4377,7 @@
     }
    ],
    "trio_unmatched": [],
-   "carb_gap": -94.0,
+   "carb_gap": -97.0,
    "low_treatments": 4,
    "low_treatment_carbs": 64.0,
    "mismatches": 5
