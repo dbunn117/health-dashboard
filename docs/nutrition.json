@@ -1,6 +1,6 @@
 {
- "generated_pt": "2026-12-31T13:20:59-08:00",
- "log_updated_pt": "2026-12-31T10:32:07-08:00",
+ "generated_pt": "2026-12-31T13:36:16-08:00",
+ "log_updated_pt": "2026-12-31T13:36:16-08:00",
  "trio_synced_pt": "2026-12-31T13:20:59-08:00",
  "targets": {
   "protein_g": [
@@ -4458,13 +4458,54 @@
      "flags": [
       "No Trio carb entry"
      ]
+    },
+    {
+     "time": "13:15",
+     "name": "TRUEplus glucose tablets ×4 (post-run low treatment, 88↘)",
+     "kcal": 64.0,
+     "protein": 0.0,
+     "carbs": 16.0,
+     "fat": 0.0,
+     "approx": false,
+     "missing": [],
+     "trio_text": "15 g @ 13:15 ✓",
+     "low_treatment": true,
+     "not_food": false,
+     "notes": "Treadmill 10K ~12:05–13:05 (rain).",
+     "trio_g": 15.0,
+     "trio_times": [
+      "13:15"
+     ],
+     "diff": -1.0,
+     "recon": "ok",
+     "flags": []
+    },
+    {
+     "time": "~13:40",
+     "name": "Lunch (planned): 250 g cooked beef-and-veg mix (≈174 g beef + 76 g veg) + 2 cups cooked 365 Vegetable Fried Rice",
+     "kcal": 595.0,
+     "protein": 57.0,
+     "carbs": 62.0,
+     "fat": 11.0,
+     "approx": false,
+     "missing": [],
+     "trio_text": "62 g advised",
+     "low_treatment": false,
+     "not_food": false,
+     "notes": "Fried rice label: 140 kcal/3 P/29 C/1 F per 1 cup (126 g frozen); whole 567 g bag cooked, 2 of ~4.5 cups eaten. Beef mix per Dec 30 split. Salad not included (add ~8 g carbs if eaten). Provisional until David confirms.",
+     "trio_g": null,
+     "trio_times": [],
+     "recon": "not_in_trio",
+     "flags": [
+      "No Trio carb entry"
+     ]
     }
    ],
    "totals": {
-    "kcal": 500.0,
-    "protein": 45.3,
-    "carbs": 50.0,
-    "fat": 13.7
+    "kcal": 1159.0,
+    "protein": 102.3,
+    "carbs": 128.0,
+    "fat": 24.7
    },
    "totals_approx": false,
    "incomplete_rows": 0,
@@ -4481,19 +4522,13 @@
      "time": "13:15",
      "grams": 15.0,
      "note": "",
-     "matched": false
+     "matched": true
     }
    ],
-   "trio_unmatched": [
-    {
-     "time": "13:15",
-     "grams": 15.0,
-     "note": ""
-    }
-   ],
-   "carb_gap": 15.0,
-   "low_treatments": 0,
-   "low_treatment_carbs": 0.0,
+   "trio_unmatched": [],
+   "carb_gap": -63.0,
+   "low_treatments": 1,
+   "low_treatment_carbs": 16.0,
    "mismatches": 2
   }
  ]
