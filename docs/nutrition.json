@@ -1,7 +1,7 @@
 {
- "generated_pt": "2027-01-01T14:58:10-08:00",
+ "generated_pt": "2027-01-01T15:20:54-08:00",
  "log_updated_pt": "2027-01-01T14:58:10-08:00",
- "trio_synced_pt": "2027-01-01T13:21:02-08:00",
+ "trio_synced_pt": "2027-01-01T15:20:54-08:00",
  "targets": {
   "protein_g": [
    175,
@@ -4763,11 +4763,14 @@
      "low_treatment": false,
      "not_food": false,
      "notes": "Reported 14:57.",
-     "trio_g": null,
-     "trio_times": [],
-     "recon": "not_in_trio",
+     "trio_g": 18.0,
+     "trio_times": [
+      "15:00"
+     ],
+     "diff": 16.0,
+     "recon": "mismatch",
      "flags": [
-      "No Trio carb entry"
+      "Trio 16 g over"
      ]
     },
     {
@@ -4799,7 +4802,7 @@
    },
    "totals_approx": false,
    "incomplete_rows": 0,
-   "trio_total": 112.0,
+   "trio_total": 130.0,
    "trio_test_g": 0,
    "trio_entries": [
     {
@@ -4813,10 +4816,16 @@
      "grams": 62.0,
      "note": "",
      "matched": true
+    },
+    {
+     "time": "15:00",
+     "grams": 18.0,
+     "note": "",
+     "matched": true
     }
    ],
    "trio_unmatched": [],
-   "carb_gap": -19.0,
+   "carb_gap": -1.0,
    "low_treatments": 0,
    "low_treatment_carbs": 0.0,
    "mismatches": 2
