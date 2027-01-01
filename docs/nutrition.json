@@ -1,6 +1,6 @@
 {
- "generated_pt": "2026-12-31T22:54:56-08:00",
- "log_updated_pt": "2026-12-31T22:54:54-08:00",
+ "generated_pt": "2026-12-31T23:22:05-08:00",
+ "log_updated_pt": "2026-12-31T23:22:05-08:00",
  "trio_synced_pt": "2026-12-31T22:54:56-08:00",
  "targets": {
   "protein_g": [
@@ -4606,40 +4606,34 @@
     },
     {
      "time": "21:36",
-     "name": "⚠️ Trio carb correction 15 g with no matching food reported",
-     "kcal": null,
-     "protein": null,
+     "name": "Low treatment: 4 Lakrids by Bülow chocolate-coated liquorice balls (~24 g; 5 pcs = 30 g)",
+     "kcal": 114.0,
+     "protein": 1.0,
      "carbs": 15.0,
-     "fat": null,
+     "fat": 5.0,
      "approx": false,
-     "missing": [
-      "kcal",
-      "protein",
-      "fat"
-     ],
-     "trio_text": "15 g @ 21:36",
+     "missing": [],
+     "trio_text": "15 g @ 21:36 ✓",
      "low_treatment": true,
      "not_food": false,
-     "notes": "Likely low treatment for the 62; asked David what it was.",
+     "notes": "Reported 23:21. Label: 475 kcal/64 C/22 F/5.5 P per 100 g. Chocolate fat makes it slower than tablets for lows.",
      "trio_g": 15.0,
      "trio_times": [
       "21:36"
      ],
      "diff": 0.0,
      "recon": "ok",
-     "flags": [
-      "Missing kcal, protein, fat"
-     ]
+     "flags": []
     }
    ],
    "totals": {
-    "kcal": 3446.0,
-    "protein": 213.6,
+    "kcal": 3560.0,
+    "protein": 214.6,
     "carbs": 389.0,
-    "fat": 119.9
+    "fat": 124.9
    },
    "totals_approx": false,
-   "incomplete_rows": 1,
+   "incomplete_rows": 0,
    "trio_total": 386.0,
    "trio_test_g": 0,
    "trio_entries": [
