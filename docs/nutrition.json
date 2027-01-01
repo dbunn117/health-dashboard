@@ -1,6 +1,6 @@
 {
- "generated_pt": "2027-01-01T09:35:48-08:00",
- "log_updated_pt": "2027-01-01T09:35:48-08:00",
+ "generated_pt": "2027-01-01T09:36:02-08:00",
+ "log_updated_pt": "2027-01-01T09:35:59-08:00",
  "trio_synced_pt": "2027-01-01T09:20:39-08:00",
  "targets": {
   "protein_g": [
@@ -4689,7 +4689,7 @@
   {
    "date": "2027-01-01",
    "label": "Rest day unless the boys nap (Ladder Plant Seeds lower, optional)",
-   "logged": false,
+   "logged": true,
    "day_type": "rest",
    "kcal_target": [
     2350,
@@ -4707,12 +4707,33 @@
     70,
     85
    ],
-   "meals": [],
+   "meals": [
+    {
+     "time": "09:34",
+     "name": "Usual breakfast bowl + coffee with ⅓ cup Fairlife whole milk",
+     "kcal": 450.0,
+     "protein": 41.0,
+     "carbs": 48.0,
+     "fat": 11.0,
+     "approx": false,
+     "missing": [],
+     "trio_text": "50 g @ 09:34 ✓ (bolus 3.6 U)",
+     "low_treatment": false,
+     "not_food": false,
+     "notes": "Reported 09:35. Later than usual. BG 138 flat. Coffee milk 2 g included in the 50 g entry.",
+     "trio_g": null,
+     "trio_times": [],
+     "recon": "not_in_trio",
+     "flags": [
+      "No Trio carb entry"
+     ]
+    }
+   ],
    "totals": {
-    "kcal": null,
-    "protein": null,
-    "carbs": null,
-    "fat": null
+    "kcal": 450.0,
+    "protein": 41.0,
+    "carbs": 48.0,
+    "fat": 11.0
    },
    "totals_approx": false,
    "incomplete_rows": 0,
@@ -4720,10 +4741,10 @@
    "trio_test_g": 0,
    "trio_entries": [],
    "trio_unmatched": [],
-   "carb_gap": null,
+   "carb_gap": -48.0,
    "low_treatments": 0,
    "low_treatment_carbs": 0.0,
-   "mismatches": 0
+   "mismatches": 1
   }
  ]
 }
