@@ -1,7 +1,7 @@
 {
- "generated_pt": "2026-12-31T18:12:00-08:00",
+ "generated_pt": "2026-12-31T21:20:39-08:00",
  "log_updated_pt": "2026-12-31T18:11:58-08:00",
- "trio_synced_pt": "2026-12-31T18:12:00-08:00",
+ "trio_synced_pt": "2026-12-31T21:20:39-08:00",
  "targets": {
   "protein_g": [
    175,
@@ -4592,7 +4592,7 @@
    },
    "totals_approx": false,
    "incomplete_rows": 0,
-   "trio_total": 171.0,
+   "trio_total": 371.0,
    "trio_test_g": 0,
    "trio_entries": [
     {
@@ -4624,13 +4624,25 @@
      "grams": 29.0,
      "note": "",
      "matched": true
+    },
+    {
+     "time": "19:54",
+     "grams": 200.0,
+     "note": "",
+     "matched": false
     }
    ],
-   "trio_unmatched": [],
-   "carb_gap": -5.0,
+   "trio_unmatched": [
+    {
+     "time": "19:54",
+     "grams": 200.0,
+     "note": ""
+    }
+   ],
+   "carb_gap": 195.0,
    "low_treatments": 2,
    "low_treatment_carbs": 32.0,
-   "mismatches": 3
+   "mismatches": 4
   }
  ]
 }
