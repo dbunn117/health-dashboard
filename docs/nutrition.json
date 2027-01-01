@@ -1,7 +1,7 @@
 {
- "generated_pt": "2026-12-31T17:20:42-08:00",
- "log_updated_pt": "2026-12-31T15:14:07-08:00",
- "trio_synced_pt": "2026-12-31T17:20:42-08:00",
+ "generated_pt": "2026-12-31T18:12:00-08:00",
+ "log_updated_pt": "2026-12-31T18:11:58-08:00",
+ "trio_synced_pt": "2026-12-31T18:12:00-08:00",
  "targets": {
   "protein_g": [
    175,
@@ -4541,13 +4541,54 @@
      "flags": [
       "No Trio carb entry"
      ]
+    },
+    {
+     "time": "15:36",
+     "name": "Apple juice bottle, 250 ml (walking to park; 93→ flat, 2.5 U IOB)",
+     "kcal": 115.0,
+     "protein": 0.0,
+     "carbs": 28.0,
+     "fat": 0.0,
+     "approx": false,
+     "missing": [],
+     "trio_text": "29 g @ 15:36 ✓",
+     "low_treatment": false,
+     "not_food": false,
+     "notes": "Reported 18:11. Bottle size per Evelyn inventory (250 ml). TT 170 ×90 min set 15:33 by Heather, verified 15:39.",
+     "trio_g": 29.0,
+     "trio_times": [
+      "15:36"
+     ],
+     "diff": 1.0,
+     "recon": "ok",
+     "flags": []
+    },
+    {
+     "time": "18:11",
+     "name": "Homemade biltong, 50 g",
+     "kcal": 130.0,
+     "protein": 27.0,
+     "carbs": 1.0,
+     "fat": 2.5,
+     "approx": false,
+     "missing": [],
+     "trio_text": "none (protein only)",
+     "low_treatment": false,
+     "not_food": false,
+     "notes": "Estimate for lean dried beef round (~260 kcal/54 P/2 C/5 F per 100 g); no spice-mix sugar assumed.",
+     "trio_g": null,
+     "trio_times": [],
+     "recon": "not_in_trio",
+     "flags": [
+      "No Trio carb entry"
+     ]
     }
    ],
    "totals": {
-    "kcal": 1276.0,
-    "protein": 106.6,
-    "carbs": 147.0,
-    "fat": 27.4
+    "kcal": 1521.0,
+    "protein": 133.6,
+    "carbs": 176.0,
+    "fat": 29.9
    },
    "totals_approx": false,
    "incomplete_rows": 0,
@@ -4582,17 +4623,11 @@
      "time": "15:36",
      "grams": 29.0,
      "note": "",
-     "matched": false
+     "matched": true
     }
    ],
-   "trio_unmatched": [
-    {
-     "time": "15:36",
-     "grams": 29.0,
-     "note": ""
-    }
-   ],
-   "carb_gap": 24.0,
+   "trio_unmatched": [],
+   "carb_gap": -5.0,
    "low_treatments": 2,
    "low_treatment_carbs": 32.0,
    "mismatches": 3
