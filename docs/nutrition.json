@@ -1,6 +1,6 @@
 {
- "generated_pt": "2027-01-01T13:21:02-08:00",
- "log_updated_pt": "2027-01-01T13:12:09-08:00",
+ "generated_pt": "2027-01-01T14:58:10-08:00",
+ "log_updated_pt": "2027-01-01T14:58:10-08:00",
  "trio_synced_pt": "2027-01-01T13:21:02-08:00",
  "targets": {
   "protein_g": [
@@ -4738,7 +4738,7 @@
      "fat": 11.0,
      "approx": false,
      "missing": [],
-     "trio_text": "63 g advised (check)",
+     "trio_text": "62 g @ 13:18 ✓ (bolus 4.2 U)",
      "low_treatment": false,
      "not_food": false,
      "notes": "Reported 13:11. Rest day, so full Trio dose advised. Leaves ~57 g of the fried rice bag.",
@@ -4749,13 +4749,53 @@
      "diff": -1.0,
      "recon": "ok",
      "flags": []
+    },
+    {
+     "time": "14:57",
+     "name": "2nd coffee with ⅓ cup Fairlife whole milk",
+     "kcal": 50.0,
+     "protein": 4.3,
+     "carbs": 2.0,
+     "fat": 2.7,
+     "approx": false,
+     "missing": [],
+     "trio_text": "none (by design)",
+     "low_treatment": false,
+     "not_food": false,
+     "notes": "Reported 14:57.",
+     "trio_g": null,
+     "trio_times": [],
+     "recon": "not_in_trio",
+     "flags": [
+      "No Trio carb entry"
+     ]
+    },
+    {
+     "time": "14:57",
+     "name": "Barebells protein bar, 55 g (flavor not stated)",
+     "kcal": 200.0,
+     "protein": 20.0,
+     "carbs": 18.0,
+     "fat": 8.0,
+     "approx": false,
+     "missing": [],
+     "trio_text": "18 g advised (check)",
+     "low_treatment": false,
+     "not_food": false,
+     "notes": "Label: 3 g fiber, 5 g sugar alcohol, 1 g sugar. Total carbs entered, no net-carb conversion. BG 132 flat.",
+     "trio_g": null,
+     "trio_times": [],
+     "recon": "not_in_trio",
+     "flags": [
+      "No Trio carb entry"
+     ]
     }
    ],
    "totals": {
-    "kcal": 1048.0,
-    "protein": 98.0,
-    "carbs": 111.0,
-    "fat": 22.0
+    "kcal": 1298.0,
+    "protein": 122.3,
+    "carbs": 131.0,
+    "fat": 32.7
    },
    "totals_approx": false,
    "incomplete_rows": 0,
@@ -4776,10 +4816,10 @@
     }
    ],
    "trio_unmatched": [],
-   "carb_gap": 1.0,
+   "carb_gap": -19.0,
    "low_treatments": 0,
    "low_treatment_carbs": 0.0,
-   "mismatches": 0
+   "mismatches": 2
   }
  ]
 }
