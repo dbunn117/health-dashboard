@@ -1,7 +1,7 @@
 {
- "generated_pt": "2027-01-01T13:12:14-08:00",
+ "generated_pt": "2027-01-01T13:21:02-08:00",
  "log_updated_pt": "2027-01-01T13:12:09-08:00",
- "trio_synced_pt": "2027-01-01T13:12:14-08:00",
+ "trio_synced_pt": "2027-01-01T13:21:02-08:00",
  "targets": {
   "protein_g": [
    175,
@@ -4742,12 +4742,13 @@
      "low_treatment": false,
      "not_food": false,
      "notes": "Reported 13:11. Rest day, so full Trio dose advised. Leaves ~57 g of the fried rice bag.",
-     "trio_g": null,
-     "trio_times": [],
-     "recon": "not_in_trio",
-     "flags": [
-      "No Trio carb entry"
-     ]
+     "trio_g": 62.0,
+     "trio_times": [
+      "13:18"
+     ],
+     "diff": -1.0,
+     "recon": "ok",
+     "flags": []
     }
    ],
    "totals": {
@@ -4758,7 +4759,7 @@
    },
    "totals_approx": false,
    "incomplete_rows": 0,
-   "trio_total": 50.0,
+   "trio_total": 112.0,
    "trio_test_g": 0,
    "trio_entries": [
     {
@@ -4766,13 +4767,19 @@
      "grams": 50.0,
      "note": "",
      "matched": true
+    },
+    {
+     "time": "13:18",
+     "grams": 62.0,
+     "note": "",
+     "matched": true
     }
    ],
    "trio_unmatched": [],
-   "carb_gap": -61.0,
+   "carb_gap": 1.0,
    "low_treatments": 0,
    "low_treatment_carbs": 0.0,
-   "mismatches": 1
+   "mismatches": 0
   }
  ]
 }
