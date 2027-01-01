@@ -1,7 +1,7 @@
 {
- "generated_pt": "2027-01-01T09:36:02-08:00",
+ "generated_pt": "2027-01-01T10:20:31-08:00",
  "log_updated_pt": "2027-01-01T09:35:59-08:00",
- "trio_synced_pt": "2027-01-01T09:20:39-08:00",
+ "trio_synced_pt": "2027-01-01T10:20:31-08:00",
  "targets": {
   "protein_g": [
    175,
@@ -4721,12 +4721,13 @@
      "low_treatment": false,
      "not_food": false,
      "notes": "Reported 09:35. Later than usual. BG 138 flat. Coffee milk 2 g included in the 50 g entry.",
-     "trio_g": null,
-     "trio_times": [],
-     "recon": "not_in_trio",
-     "flags": [
-      "No Trio carb entry"
-     ]
+     "trio_g": 50.0,
+     "trio_times": [
+      "09:34"
+     ],
+     "diff": 2.0,
+     "recon": "ok",
+     "flags": []
     }
    ],
    "totals": {
@@ -4737,14 +4738,21 @@
    },
    "totals_approx": false,
    "incomplete_rows": 0,
-   "trio_total": 0.0,
+   "trio_total": 50.0,
    "trio_test_g": 0,
-   "trio_entries": [],
+   "trio_entries": [
+    {
+     "time": "09:34",
+     "grams": 50.0,
+     "note": "",
+     "matched": true
+    }
+   ],
    "trio_unmatched": [],
-   "carb_gap": -48.0,
+   "carb_gap": 2.0,
    "low_treatments": 0,
    "low_treatment_carbs": 0.0,
-   "mismatches": 1
+   "mismatches": 0
   }
  ]
 }
