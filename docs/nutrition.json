@@ -1,6 +1,6 @@
 {
- "generated_pt": "2027-01-01T09:20:39-08:00",
- "log_updated_pt": "2027-01-01T07:56:42-08:00",
+ "generated_pt": "2027-01-01T09:35:48-08:00",
+ "log_updated_pt": "2027-01-01T09:35:48-08:00",
  "trio_synced_pt": "2027-01-01T09:20:39-08:00",
  "targets": {
   "protein_g": [
@@ -4685,6 +4685,45 @@
    "low_treatments": 3,
    "low_treatment_carbs": 47.0,
    "mismatches": 3
+  },
+  {
+   "date": "2027-01-01",
+   "label": "Rest day unless the boys nap (Ladder Plant Seeds lower, optional)",
+   "logged": false,
+   "day_type": "rest",
+   "kcal_target": [
+    2350,
+    2550
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    210,
+    260
+   ],
+   "fat_target": [
+    70,
+    85
+   ],
+   "meals": [],
+   "totals": {
+    "kcal": null,
+    "protein": null,
+    "carbs": null,
+    "fat": null
+   },
+   "totals_approx": false,
+   "incomplete_rows": 0,
+   "trio_total": 0.0,
+   "trio_test_g": 0,
+   "trio_entries": [],
+   "trio_unmatched": [],
+   "carb_gap": null,
+   "low_treatments": 0,
+   "low_treatment_carbs": 0.0,
+   "mismatches": 0
   }
  ]
 }
