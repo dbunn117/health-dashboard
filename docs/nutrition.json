@@ -1,7 +1,7 @@
 {
- "generated_pt": "2027-01-01T10:20:31-08:00",
- "log_updated_pt": "2027-01-01T09:35:59-08:00",
- "trio_synced_pt": "2027-01-01T10:20:31-08:00",
+ "generated_pt": "2027-01-01T13:12:14-08:00",
+ "log_updated_pt": "2027-01-01T13:12:09-08:00",
+ "trio_synced_pt": "2027-01-01T13:12:14-08:00",
  "targets": {
   "protein_g": [
    175,
@@ -4728,13 +4728,33 @@
      "diff": 2.0,
      "recon": "ok",
      "flags": []
+    },
+    {
+     "time": "13:11",
+     "name": "Lunch: 250 g prepped beef mix + 250 g 365 Vegetable Fried Rice (same as Dec 31)",
+     "kcal": 598.0,
+     "protein": 57.0,
+     "carbs": 63.0,
+     "fat": 11.0,
+     "approx": false,
+     "missing": [],
+     "trio_text": "63 g advised (check)",
+     "low_treatment": false,
+     "not_food": false,
+     "notes": "Reported 13:11. Rest day, so full Trio dose advised. Leaves ~57 g of the fried rice bag.",
+     "trio_g": null,
+     "trio_times": [],
+     "recon": "not_in_trio",
+     "flags": [
+      "No Trio carb entry"
+     ]
     }
    ],
    "totals": {
-    "kcal": 450.0,
-    "protein": 41.0,
-    "carbs": 48.0,
-    "fat": 11.0
+    "kcal": 1048.0,
+    "protein": 98.0,
+    "carbs": 111.0,
+    "fat": 22.0
    },
    "totals_approx": false,
    "incomplete_rows": 0,
@@ -4749,10 +4769,10 @@
     }
    ],
    "trio_unmatched": [],
-   "carb_gap": 2.0,
+   "carb_gap": -61.0,
    "low_treatments": 0,
    "low_treatment_carbs": 0.0,
-   "mismatches": 0
+   "mismatches": 1
   }
  ]
 }
