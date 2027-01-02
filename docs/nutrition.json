@@ -1,7 +1,7 @@
 {
- "generated_pt": "2027-01-01T18:20:26-08:00",
- "log_updated_pt": "2027-01-01T18:20:18-08:00",
- "trio_synced_pt": "2027-01-01T18:20:04-08:00",
+ "generated_pt": "2027-01-01T21:20:21-08:00",
+ "log_updated_pt": "2027-01-01T21:19:42-08:00",
+ "trio_synced_pt": "2027-01-01T21:20:21-08:00",
  "targets": {
   "protein_g": [
    175,
@@ -4833,17 +4833,59 @@
      "flags": [
       "No Trio carb entry"
      ]
+    },
+    {
+     "time": "19:49",
+     "name": "Dinner: 1/5 batch TJ ground chicken + brown rice (meal prep)",
+     "kcal": 781.0,
+     "protein": 63.0,
+     "carbs": 74.0,
+     "fat": 25.0,
+     "approx": false,
+     "missing": [],
+     "trio_text": "74 g @ 19:54 ✓ (bolus 2.0 U)",
+     "low_treatment": false,
+     "not_food": false,
+     "notes": "Reported 19:49. BG 145↘ with 2.7 U IOB. Dipped to 101 ~20:19.",
+     "trio_g": 74.0,
+     "trio_times": [
+      "19:54"
+     ],
+     "diff": 0.0,
+     "recon": "ok",
+     "flags": []
+    },
+    {
+     "time": "20:44",
+     "name": "See's Candies, assumed 1 piece (~16 g) — count to confirm",
+     "kcal": 70.0,
+     "protein": 0.5,
+     "carbs": 9.0,
+     "fat": 4.0,
+     "approx": false,
+     "missing": [],
+     "trio_text": "10 g @ 20:44 (assumed match)",
+     "low_treatment": false,
+     "not_food": false,
+     "notes": "Reported 21:19. Generic See's piece estimate.",
+     "trio_g": 10.0,
+     "trio_times": [
+      "20:44"
+     ],
+     "diff": 1.0,
+     "recon": "ok",
+     "flags": []
     }
    ],
    "totals": {
-    "kcal": 1478.0,
-    "protein": 125.7,
-    "carbs": 156.0,
-    "fat": 40.9
+    "kcal": 2329.0,
+    "protein": 189.2,
+    "carbs": 239.0,
+    "fat": 69.9
    },
    "totals_approx": false,
    "incomplete_rows": 0,
-   "trio_total": 145.0,
+   "trio_total": 229.0,
    "trio_test_g": 0,
    "trio_entries": [
     {
@@ -4869,10 +4911,22 @@
      "grams": 15.0,
      "note": "",
      "matched": true
+    },
+    {
+     "time": "19:54",
+     "grams": 74.0,
+     "note": "",
+     "matched": true
+    },
+    {
+     "time": "20:44",
+     "grams": 10.0,
+     "note": "",
+     "matched": true
     }
    ],
    "trio_unmatched": [],
-   "carb_gap": -11.0,
+   "carb_gap": -10.0,
    "low_treatments": 0,
    "low_treatment_carbs": 0.0,
    "mismatches": 3
