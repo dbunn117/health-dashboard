@@ -1,6 +1,6 @@
 {
- "generated_pt": "2027-01-01T17:20:17-08:00",
- "log_updated_pt": "2027-01-01T14:58:10-08:00",
+ "generated_pt": "2027-01-01T17:26:28-08:00",
+ "log_updated_pt": "2027-01-01T17:26:28-08:00",
  "trio_synced_pt": "2027-01-01T17:20:17-08:00",
  "targets": {
   "protein_g": [
@@ -4763,14 +4763,11 @@
      "low_treatment": false,
      "not_food": false,
      "notes": "Reported 14:57.",
-     "trio_g": 18.0,
-     "trio_times": [
-      "15:00"
-     ],
-     "diff": 16.0,
-     "recon": "mismatch",
+     "trio_g": null,
+     "trio_times": [],
+     "recon": "not_in_trio",
      "flags": [
-      "Trio 16 g over"
+      "No Trio carb entry"
      ]
     },
     {
@@ -4782,10 +4779,31 @@
      "fat": 8.0,
      "approx": false,
      "missing": [],
-     "trio_text": "18 g advised (check)",
+     "trio_text": "18 g @ 15:00 ✓",
      "low_treatment": false,
      "not_food": false,
      "notes": "Label: 3 g fiber, 5 g sugar alcohol, 1 g sugar. Total carbs entered, no net-carb conversion. BG 132 flat.",
+     "trio_g": 18.0,
+     "trio_times": [
+      "15:00"
+     ],
+     "diff": 0.0,
+     "recon": "ok",
+     "flags": []
+    },
+    {
+     "time": "17:25",
+     "name": "Gala apple, medium (~170 g, size assumed)",
+     "kcal": 85.0,
+     "protein": 0.4,
+     "carbs": 22.0,
+     "fat": 0.2,
+     "approx": false,
+     "missing": [],
+     "trio_text": "15 g @ 17:25 (bolus 0.2 U) — 7 g under",
+     "low_treatment": false,
+     "not_food": false,
+     "notes": "Reported 17:26. BG 153 flat. If it was a small apple (~130 g), 15–17 g is right.",
      "trio_g": null,
      "trio_times": [],
      "recon": "not_in_trio",
@@ -4795,10 +4813,10 @@
     }
    ],
    "totals": {
-    "kcal": 1298.0,
-    "protein": 122.3,
-    "carbs": 131.0,
-    "fat": 32.7
+    "kcal": 1383.0,
+    "protein": 122.7,
+    "carbs": 153.0,
+    "fat": 32.9
    },
    "totals_approx": false,
    "incomplete_rows": 0,
@@ -4825,7 +4843,7 @@
     }
    ],
    "trio_unmatched": [],
-   "carb_gap": -1.0,
+   "carb_gap": -23.0,
    "low_treatments": 0,
    "low_treatment_carbs": 0.0,
    "mismatches": 2
