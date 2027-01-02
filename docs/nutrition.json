@@ -1,7 +1,7 @@
 {
- "generated_pt": "2027-01-02T08:29:19-08:00",
- "log_updated_pt": "2027-01-02T07:51:55-08:00",
- "trio_synced_pt": "2027-01-02T08:27:19-08:00",
+ "generated_pt": "2027-01-02T10:20:45-08:00",
+ "log_updated_pt": "2027-01-02T09:22:09-08:00",
+ "trio_synced_pt": "2027-01-02T10:20:45-08:00",
  "targets": {
   "protein_g": [
    175,
@@ -4932,6 +4932,86 @@
    "low_treatments": 0,
    "low_treatment_carbs": 0.0,
    "mismatches": 4
+  },
+  {
+   "date": "2027-01-02",
+   "label": "Pickleball with Matt 9:30–11:00 (Bay Club Redwood Shores)",
+   "logged": true,
+   "day_type": "training",
+   "kcal_target": [
+    2650,
+    2800
+   ],
+   "protein_target": [
+    175,
+    195
+   ],
+   "carbs_target": [
+    275,
+    325
+   ],
+   "fat_target": [
+    70,
+    85
+   ],
+   "meals": [
+    {
+     "time": "08:48",
+     "name": "Breakfast: 2 slices Dave's Killer Bread 21 Whole Grains and Seeds + 5 scrambled eggs cooked in butter (~2 tsp assumed)",
+     "kcal": 650.0,
+     "protein": 42.0,
+     "carbs": 46.0,
+     "fat": 35.0,
+     "approx": false,
+     "missing": [],
+     "trio_text": "45 g @ 08:48 ✓ (bolus 2.0 U)",
+     "low_treatment": false,
+     "not_food": false,
+     "notes": "Reported by voice 09:21. Bread label ~110 kcal/5 P/22 C/1.5 F per slice; large egg ~72/6.3/0.4/4.8; butter ~34 kcal/3.8 F per tsp. Different from usual oats bowl. TT 170 set 08:10 for pickleball, verified 08:17. BG 153 flat at 09:19, IOB 1.5 U.",
+     "trio_g": 45.0,
+     "trio_times": [
+      "08:48"
+     ],
+     "diff": -1.0,
+     "recon": "ok",
+     "flags": []
+    }
+   ],
+   "totals": {
+    "kcal": 650.0,
+    "protein": 42.0,
+    "carbs": 46.0,
+    "fat": 35.0
+   },
+   "totals_approx": false,
+   "incomplete_rows": 0,
+   "trio_total": 60.0,
+   "trio_test_g": 0,
+   "trio_entries": [
+    {
+     "time": "08:48",
+     "grams": 45.0,
+     "note": "",
+     "matched": true
+    },
+    {
+     "time": "09:59",
+     "grams": 15.0,
+     "note": "",
+     "matched": false
+    }
+   ],
+   "trio_unmatched": [
+    {
+     "time": "09:59",
+     "grams": 15.0,
+     "note": ""
+    }
+   ],
+   "carb_gap": 14.0,
+   "low_treatments": 0,
+   "low_treatment_carbs": 0.0,
+   "mismatches": 1
   }
  ]
 }
