@@ -1,7 +1,7 @@
 {
- "generated_pt": "2027-01-01T21:20:21-08:00",
- "log_updated_pt": "2027-01-01T21:19:42-08:00",
- "trio_synced_pt": "2027-01-01T21:20:21-08:00",
+ "generated_pt": "2027-01-02T08:20:45-08:00",
+ "log_updated_pt": "2027-01-02T07:51:55-08:00",
+ "trio_synced_pt": "2027-01-02T08:20:45-08:00",
  "targets": {
   "protein_g": [
    175,
@@ -4857,31 +4857,33 @@
     },
     {
      "time": "20:44",
-     "name": "See's Candies, assumed 1 piece (~16 g) — count to confirm",
-     "kcal": 70.0,
-     "protein": 0.5,
-     "carbs": 9.0,
-     "fat": 4.0,
+     "name": "See's Candies, 2 pieces (~32 g)",
+     "kcal": 140.0,
+     "protein": 1.0,
+     "carbs": 18.0,
+     "fat": 8.0,
      "approx": false,
      "missing": [],
-     "trio_text": "10 g @ 20:44 (assumed match)",
+     "trio_text": "10 g @ 20:44 — 8 g under",
      "low_treatment": false,
      "not_food": false,
-     "notes": "Reported 21:19. Generic See's piece estimate.",
+     "notes": "Reported 21:19, count confirmed 21:30. Generic See's piece estimate (~70 kcal/9 C/4 F each). Suggested adding 8 g.",
      "trio_g": 10.0,
      "trio_times": [
       "20:44"
      ],
-     "diff": 1.0,
-     "recon": "ok",
-     "flags": []
+     "diff": -8.0,
+     "recon": "mismatch",
+     "flags": [
+      "Trio 8 g under"
+     ]
     }
    ],
    "totals": {
-    "kcal": 2329.0,
-    "protein": 189.2,
-    "carbs": 239.0,
-    "fat": 69.9
+    "kcal": 2399.0,
+    "protein": 189.7,
+    "carbs": 248.0,
+    "fat": 73.9
    },
    "totals_approx": false,
    "incomplete_rows": 0,
@@ -4926,10 +4928,10 @@
     }
    ],
    "trio_unmatched": [],
-   "carb_gap": -10.0,
+   "carb_gap": -19.0,
    "low_treatments": 0,
    "low_treatment_carbs": 0.0,
-   "mismatches": 3
+   "mismatches": 4
   }
  ]
 }
