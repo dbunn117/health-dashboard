@@ -1,7 +1,7 @@
 {
- "generated_pt": "2027-01-01T17:26:28-08:00",
+ "generated_pt": "2027-01-01T18:20:04-08:00",
  "log_updated_pt": "2027-01-01T17:26:28-08:00",
- "trio_synced_pt": "2027-01-01T17:20:17-08:00",
+ "trio_synced_pt": "2027-01-01T18:20:04-08:00",
  "targets": {
   "protein_g": [
    175,
@@ -4804,11 +4804,14 @@
      "low_treatment": false,
      "not_food": false,
      "notes": "Reported 17:26. BG 153 flat. If it was a small apple (~130 g), 15–17 g is right.",
-     "trio_g": null,
-     "trio_times": [],
-     "recon": "not_in_trio",
+     "trio_g": 15.0,
+     "trio_times": [
+      "17:25"
+     ],
+     "diff": -7.0,
+     "recon": "mismatch",
      "flags": [
-      "No Trio carb entry"
+      "Trio 7 g under"
      ]
     }
    ],
@@ -4820,7 +4823,7 @@
    },
    "totals_approx": false,
    "incomplete_rows": 0,
-   "trio_total": 130.0,
+   "trio_total": 145.0,
    "trio_test_g": 0,
    "trio_entries": [
     {
@@ -4840,10 +4843,16 @@
      "grams": 18.0,
      "note": "",
      "matched": true
+    },
+    {
+     "time": "17:25",
+     "grams": 15.0,
+     "note": "",
+     "matched": true
     }
    ],
    "trio_unmatched": [],
-   "carb_gap": -23.0,
+   "carb_gap": -8.0,
    "low_treatments": 0,
    "low_treatment_carbs": 0.0,
    "mismatches": 2
